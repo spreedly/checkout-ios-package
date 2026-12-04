@@ -134,7 +134,7 @@ All `Spreedly*` frameworks in a single app build must use the **same version**. 
 
 - **SPM:** `from: "1.8.0"` (accepts compatible minor/patch updates)
   - To stay within one minor line (for example 1.6.x for iOS 14 or 15 apps), use a range: `"1.6.1"..<"1.7.0"`
-- **CocoaPods:** `~> X.Y` (accepts minor and patch updates within the major); use `~> X.Y.Z` to accept patch updates only
+- **CocoaPods:** `:tag => '1.8.0'` on every Spreedly pod (see [CocoaPods](#cocoapods)). A tag is an exact version, so move every pod to the new tag together when you upgrade. Version-only requirements such as `~> X.Y` resolve from the CocoaPods Trunk registry, which has no Spreedly release after 1.7.0; `'~> 1.6.0'` still works for staying on 1.6.x
 
 ## Compatibility
 
