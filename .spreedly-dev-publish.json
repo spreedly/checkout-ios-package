@@ -1,0 +1,10 @@
+{
+  "pkg_tag": "1.8.0-dev.20261204.1",
+  "pkg_branch": "sync/v1.8.0-dev.20261204.1",
+  "version": "1.8.0",
+  "sdk_sha": "7d98cab0eb1d09349f20b0a09c3fad013e0ff743",
+  "build_run_url": "https://github.com/spreedly/checkout-ios-sdk/actions/runs/47292882518",
+  "source_branch": "HC-2097-RN-iOS-SPLTextField-card-field-UI-fixes-and-customisation-Hotel-Engine",
+  "prepared_at": "2026-12-04T09:12:17Z",
+  "status": "prepared_awaiting_publish"
+}

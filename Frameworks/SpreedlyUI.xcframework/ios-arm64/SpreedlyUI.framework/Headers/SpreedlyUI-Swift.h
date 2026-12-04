@@ -650,6 +650,8 @@ SWIFT_CLASS("_TtC10SpreedlyUI26SPLTextFieldViewController")
 @property (nonatomic, copy) NSString * _Nullable fieldTitle;
 @property (nonatomic) BOOL isRequired;
 @property (nonatomic, copy) NSString * _Nullable requiredMessage;
+/// Sentence shown under the field when built-in validation fails. A valid field stays blank.
+@property (nonatomic, copy) NSString * _Nullable merchantErrorMessage;
 @property (nonatomic) enum YearFormat yearFormat;
 @property (nonatomic, copy) NSString * _Nullable placeholder;
 @property (nonatomic) UIKeyboardType keyboardType;
