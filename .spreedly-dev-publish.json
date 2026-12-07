@@ -1,0 +1,10 @@
+{
+  "pkg_tag": "1.8.0-dev.20261207.1",
+  "pkg_branch": "sync/v1.8.0-dev.20261207.1",
+  "version": "1.8.0",
+  "sdk_sha": "34a94274a81bddf785c7dc102d6e6489e9be5af8",
+  "build_run_url": "https://github.com/spreedly/checkout-ios-sdk/actions/runs/47794237843",
+  "source_branch": "HC-2113-iOS-Paze-backend-mediated-checkout",
+  "prepared_at": "2026-12-07T11:08:13Z",
+  "status": "prepared_awaiting_publish"
+}

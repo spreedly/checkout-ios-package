@@ -4,14 +4,6 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>LICENSE</key>
-		<data>
-		NDX2AVb1wpjZKZjeqbY8J3FQsew=
-		</data>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
-		</data>
 		<key>ios-arm64/SpreedlyApplePay.framework/Headers/SpreedlyApplePay-Swift.h</key>
 		<data>
 		8aIzwfQs3IJgpUPG5JDo7fTzBY4=
@@ -46,11 +38,23 @@
 		</data>
 		<key>ios-arm64/SpreedlyApplePay.framework/SpreedlyApplePay</key>
 		<data>
-		MZwLfh+wUqK5uL0HYk0rlYOojg0=
+		imQ/DMUP58VjQ8neTpWOASI41Qg=
 		</data>
 		<key>ios-arm64/SpreedlyApplePay.framework/_CodeSignature/CodeResources</key>
 		<data>
 		Ef6/+Yqig0G18MxRLsS/D+HW5uY=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		8NEtn4qd9sAC0gAD0v6QD3Gm2AQ=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/DWARF/SpreedlyApplePay</key>
+		<data>
+		Rx1RE18W60O1tirS8YDMJHpeVRs=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyApplePay.yml</key>
+		<data>
+		LyD0XdovEZwoDkUlCfryTyH0pu4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyApplePay.framework/Headers/SpreedlyApplePay-Swift.h</key>
 		<data>
@@ -108,23 +112,25 @@
 		<data>
 		cqGvqvmpUOrruuPQoeIiJvmx5M8=
 		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		8NEtn4qd9sAC0gAD0v6QD3Gm2AQ=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/DWARF/SpreedlyApplePay</key>
+		<data>
+		tz3tnDH/DS6BfUYhPI4EQ2Yt8Gc=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyApplePay.yml</key>
+		<data>
+		lwBLVSkkHaT8CK9AwYHCldbjp/Y=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlyApplePay.yml</key>
+		<data>
+		p4WESvX2WxVdsIH6jvi7o1rLmB8=
+		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>LICENSE</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			2fOb5bs7rjpLv3OJGMGNZ2jbDwkbds/h+KCk+LWD540=
-			</data>
-		</dict>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
-			</data>
-		</dict>
 		<key>ios-arm64/SpreedlyApplePay.framework/Headers/SpreedlyApplePay-Swift.h</key>
 		<dict>
 			<key>hash2</key>
@@ -185,7 +191,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aqj/8RTCVC3IVaRGufm8Vk2WxWbmYYco1RPqQxDSXWw=
+			0hX4Tc20F2s1IixBnDi4AZYRq82GRefzqzUPsTtT6Mk=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyApplePay.framework/_CodeSignature/CodeResources</key>
@@ -193,6 +199,27 @@
 			<key>hash2</key>
 			<data>
 			QkKXDfSPwZxIRGkWOKX3htDMT7IbvQPIaaOju3L8Fk8=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/5GIchSyeloyr3t3BcrTnvaDDj8Ebd8OWC9xVUTlB9U=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/DWARF/SpreedlyApplePay</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			HiqPxH7Jbxw9Y04eMfBGfmy0bbtVXlIMBRbsTUb4Gpo=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyApplePay.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0noVNK8eY8E9LwgHozRnh77bpvXQr+dAnMbRFZj2RZM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyApplePay.framework/Headers/SpreedlyApplePay-Swift.h</key>
@@ -291,6 +318,34 @@
 			<key>hash2</key>
 			<data>
 			BaSb0mDwbKbgkV3EPcxKNTL8dgtMZNc0+FOEXydSGRY=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/5GIchSyeloyr3t3BcrTnvaDDj8Ebd8OWC9xVUTlB9U=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/DWARF/SpreedlyApplePay</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YRsvM8x4DiqBjaeDydp9wF2r1dgcROVXXIA8zuWCBbw=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyApplePay.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ZuaG4keMsrlfL1py6tRv5HPivSvixxsQ8Mzk6iXKxtE=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyApplePay.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlyApplePay.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			ud52XCmLLUjSjyZEA1yaUdaQSL4NtT2QPqud3frVlaQ=
 			</data>
 		</dict>
 	</dict>
