@@ -22,6 +22,7 @@ Each framework package includes a corresponding `.sha256` checksum file:
 - `SpreedlyBraintree.zip.sha256` - Checksum for SpreedlyBraintree framework
 - `SpreedlyClickToPay.zip.sha256` - Checksum for SpreedlyClickToPay framework
 - `SpreedlyApplePay.zip.sha256` - Checksum for SpreedlyApplePay framework
+- `SpreedlyPaze.zip.sha256` - Checksum for SpreedlyPaze framework
 
 ## Locating Checksums
 
@@ -44,7 +45,9 @@ package-repo/
 ├── SpreedlyClickToPay.zip
 ├── SpreedlyClickToPay.zip.sha256
 ├── SpreedlyApplePay.zip
-└── SpreedlyApplePay.zip.sha256
+├── SpreedlyApplePay.zip.sha256
+├── SpreedlyPaze.zip
+└── SpreedlyPaze.zip.sha256
 ```
 
 ## Verification Methods
