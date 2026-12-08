@@ -10,11 +10,11 @@
 		</data>
 		<key>THIRD-PARTY-LICENSES.md</key>
 		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
+		iKRchRxy4X2pFafTtB1BQ/2lXCI=
 		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/Info.plist</key>
 		<data>
-		xWGw8DPe6F/sQ+pIf6DYh+kgWjY=
+		BIKupiu5rJiZtYeHqG+mXoF++bA=
 		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -38,15 +38,15 @@
 		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/SpreedlySecurity</key>
 		<data>
-		/Vj9iejm279qDFG0RZAWJbq5VPg=
+		vBFWm3X3IJHYJG/9QcAhj5JxAd0=
 		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<data>
-		HmMzLOPmzEIWtF9oEWECh4aMh9Q=
+		VLozkcYeFc06HFnECSLFc5uMWIM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Info.plist</key>
 		<data>
-		4UzThg7Ljlqaar4BspVZHPg/36A=
+		rG7h3ItOD1FYsoLhwcr0zwNrtPA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -86,11 +86,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/SpreedlySecurity</key>
 		<data>
-		iChjAo7uPOFW4a3Q5ktnkMHeOJ0=
+		VO9ou3eNkX/mygy5C4A+F459oH8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<data>
-		I1U6MvM6Rng6tAslhmODE5hFyKM=
+		hRpo5PHpbRXjUI1jyDegGLnOzoQ=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -106,14 +106,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
+			iodlndTtZAG8W89j69aBy0TBuVZXj1KlL1K4of7heQk=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlySecurity.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			njTMkLqR170cHDy+/JXQ9Tfj/zqeX/oftpW3lb3iGpc=
+			H5xq8v0HN8dUZc7nApaf6HBVqxwGf7dfkW+YDgvfNRo=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -155,21 +155,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wNH5HBVC+MD35oVK1srYf5uGNyE2pZeC4Ik6PzALIIU=
+			/aIF/iUrFyNpsVLnmdw1hlUJ4LehQWHQgVSE0I8ojfU=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pG7FAJzmKtyZfJtk0dM18c2b/kLp6rXiQlikW5f+q5s=
+			bXq4QWjmp0ujBMJ02c7WuSwxkgqBoxWazYBpBLE/X90=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ow+7GKAoqTNUvX47JbB5fNtpHfHSK24ScIBgSsCO6Do=
+			XyWy0rYjVAEn3w/9cGZYqN4OcQl2oOWGIRX1G/EixLE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -239,14 +239,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N07FwUsg2NkWsyaXmx5ZftJsRcgiHpzPuTcA0gvF+eE=
+			AVhUP+Z6Ga7Bd0Aron2kZ+OG1/Pp+13Mij5/ZLQnnPI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EvTXlhWSy1zmYZNzbg4oJM/2+oc5bZ/EqU6l6YRZS3k=
+			bFYvLTUidmjVUjmNkQKQLuXKP/L8P4ii8FV4ylZcB8I=
 			</data>
 		</dict>
 	</dict>

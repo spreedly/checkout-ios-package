@@ -10,7 +10,7 @@
 		</data>
 		<key>THIRD-PARTY-LICENSES.md</key>
 		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
+		iKRchRxy4X2pFafTtB1BQ/2lXCI=
 		</data>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/Headers/SpreedlyStripeRadar-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/Info.plist</key>
 		<data>
-		mcRe6z2NR9LEZdXVP5WDGa1Ey+A=
+		7KQ6AUff+t+Nb1TKPFTexhnqHJQ=
 		</data>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/Modules/SpreedlyStripeRadar.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/SpreedlyStripeRadar</key>
 		<data>
-		+q759zIeEsg7n8B436lYbMekvfo=
+		ZghmKGiOyWOtbhbMNyngIWn0r6M=
 		</data>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/_CodeSignature/CodeResources</key>
 		<data>
-		CkOM2ZtxdrVN48gDWLz0QAaZOek=
+		ZZFkizucVWNSwNkRbYS+MR/sZKQ=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/Headers/SpreedlyStripeRadar-Swift.h</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/Info.plist</key>
 		<data>
-		6bmhBc4CHmP0YckYoDYe3dUgxdo=
+		qTYz+IA1dzRYd3YpB4lDvWuFbsw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/Modules/SpreedlyStripeRadar.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -102,11 +102,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/SpreedlyStripeRadar</key>
 		<data>
-		/sq+pGXbATX9vRknRsbeb0VEXGE=
+		4Pljn1yPDLyl74PJwWxJgrA554M=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/_CodeSignature/CodeResources</key>
 		<data>
-		hKkzSHv9VUthnWcnWtA4qlWlSOI=
+		JiaysdbtDJFuZC5oHFakxUAOHbE=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -122,7 +122,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
+			iodlndTtZAG8W89j69aBy0TBuVZXj1KlL1K4of7heQk=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/Headers/SpreedlyStripeRadar-Swift.h</key>
@@ -136,7 +136,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kl3bHXIrvqXlp11JMndtnUszGuNKfsIg0g3DmSeaSiw=
+			XdhFFo3Jnq69rNmTgtMIHu3SHlktWDR2EM2zWCBlziU=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/Modules/SpreedlyStripeRadar.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -185,14 +185,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1k7KtYCyjGIxA1oWNLWNXlALBrap6XnLEQxEJ7sw2EA=
+			GYGhd58W+2lsX5Buyq7LPLkdMXA9BHGiMORDNTG2Fz0=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeRadar.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nL0iwfRy926WWErgCYyk4irmJYJIRnPXKXHl/KZOhC4=
+			RuptTZiOXD4Lpe9A3OD6NYjVjfq1o36jy+0fPfRxY9Q=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/Headers/SpreedlyStripeRadar-Swift.h</key>
@@ -206,7 +206,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aGhN03xk7lDTMVO4js8bO47gheBv41R9FjdV2V9/iA4=
+			AuaOT5gXaKQwURsh1LNuNlvyeIn2f5+jDfR1+sXQdUI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/Modules/SpreedlyStripeRadar.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -283,14 +283,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			arKzNPdrcUp8UbTDm38ex7B6NQ6qJQ4erkhUk0gE5ZE=
+			3fgImspQzfXqJ3anoEe1sc8dmKe1cg1cESiI/PDFIYA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeRadar.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			KlnHGdOFmJ956Ua1kjIOp4/P23Y6SDIpiBYTHnQz010=
+			S5l8ezeB7LzN3KkMcXvCcErzvd9GHWIGJaDVIeTdiuY=
 			</data>
 		</dict>
 	</dict>

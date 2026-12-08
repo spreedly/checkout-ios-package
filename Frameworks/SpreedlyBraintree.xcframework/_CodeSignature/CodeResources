@@ -10,7 +10,7 @@
 		</data>
 		<key>THIRD-PARTY-LICENSES.md</key>
 		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
+		iKRchRxy4X2pFafTtB1BQ/2lXCI=
 		</data>
 		<key>ios-arm64/SpreedlyBraintree.framework/Headers/SpreedlyBraintree-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/SpreedlyBraintree.framework/Info.plist</key>
 		<data>
-		1ASdctW63irbOQ+4dAtqvaNavV0=
+		A2UwYqCR8Y4zeq0j+csYh2hTcIk=
 		</data>
 		<key>ios-arm64/SpreedlyBraintree.framework/Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -46,11 +46,11 @@
 		</data>
 		<key>ios-arm64/SpreedlyBraintree.framework/SpreedlyBraintree</key>
 		<data>
-		pxMT+X7PYC5/AVQhpmXjsKwIrYg=
+		1t+qR8Tt9zPO4ptGUC2ndeblUmg=
 		</data>
 		<key>ios-arm64/SpreedlyBraintree.framework/_CodeSignature/CodeResources</key>
 		<data>
-		9VHOFzfCP2luBQ0oiBBc0o+U2z4=
+		2NSEQITraYzDk+eWSvwYCU57n6o=
 		</data>
 		<key>ios-arm64/SpreedlyBraintree.framework/en.lproj/Localizable.strings</key>
 		<dict>
@@ -67,7 +67,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/Info.plist</key>
 		<data>
-		IsfubuYXdBzjAcXAWz+HC4hiIgw=
+		OIVLf0b4pMaZ865DzGCgxtD3Spo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -111,11 +111,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/SpreedlyBraintree</key>
 		<data>
-		NSkempOe55oopv/V5JumXXXcXVc=
+		d9VoCD1c4V3tsAgUkynauXlCiV8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/_CodeSignature/CodeResources</key>
 		<data>
-		uz+OvL5cFr+pUcRGR1LxjGRq2RQ=
+		iy+f0Cww9JGW7AK4yAMAWPVvrxY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/en.lproj/Localizable.strings</key>
 		<dict>
@@ -140,7 +140,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
+			iodlndTtZAG8W89j69aBy0TBuVZXj1KlL1K4of7heQk=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyBraintree.framework/Headers/SpreedlyBraintree-Swift.h</key>
@@ -154,7 +154,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Wni4L3qsL6FDFl4W6CNpsmUurIjDdqqOkAT1h0g/Ay8=
+			6e5xceV/K5HT/HRKYsqy3fQzp9VBX59FnYKPYKJuxDQ=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyBraintree.framework/Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -203,14 +203,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			vfDNGRUpcC/Df03QG05gdfZQgR/fFrYbaS1ogIXFXWM=
+			TQFz4OLhiAAWL3xkfMXx5USzXIaU7NA6A9ad2Qa/ALA=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyBraintree.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WchM9DRbiuEkfNfjFgdIFDfjQUNSynN2M6eevh2nDmk=
+			iMIDRokPbFG9wNJu32YQ4c/wDRF5+jB8aE0no8ynFF4=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyBraintree.framework/en.lproj/Localizable.strings</key>
@@ -233,7 +233,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			l17Tc4pfcp8rigu2TTtOQV5QxeMfSa/vnbwdDMbP55o=
+			CS1GUKXZrAjBzTVGPmCSqrXkAwdPThVDcEf+1+kWXdQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -310,14 +310,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mrc7WpbtgpJTAP/9ZgOXtz7I/75e7mrfM2XjjbSjEJM=
+			gqRkXQL5gc/67w8eB5uje+WCvCuBGLAEN0Qai46A8gY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HaZS2hR591cjrO14NG4cKIJ9kjEMifw5IelSg8sFjjc=
+			RYjJAJGY41fijAgfiB+y+mLY0t8UnovXaAaTyoQ1bss=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyBraintree.framework/en.lproj/Localizable.strings</key>

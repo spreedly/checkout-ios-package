@@ -10,7 +10,7 @@
 		</data>
 		<key>THIRD-PARTY-LICENSES.md</key>
 		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
+		iKRchRxy4X2pFafTtB1BQ/2lXCI=
 		</data>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Headers/SpreedlyStripeAPM-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Info.plist</key>
 		<data>
-		53JEH35Jn890qqCKUR2DHF+lk7U=
+		ltQzROcZnw6dE5LRz6dODIb1hio=
 		</data>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/SpreedlyStripeAPM</key>
 		<data>
-		JIl1Cwdmy26CtaCsrtZFzhIfNsI=
+		zsY+3EMc5/SLe+FYGCWLJRB3Bac=
 		</data>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Stripe_Stripe3DS2.bundle/Assets.car</key>
 		<data>
@@ -799,7 +799,7 @@
 		</dict>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Stripe_StripePaymentSheet.bundle/Assets.car</key>
 		<data>
-		4cysfzq/STsTuBo1N7ygCif78FQ=
+		egJCEdTUK/7nuSdc+MOwgXTLQlA=
 		</data>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Stripe_StripePaymentSheet.bundle/Info.plist</key>
 		<data>
@@ -2350,7 +2350,7 @@
 		</dict>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/_CodeSignature/CodeResources</key>
 		<data>
-		lOY3H9a/zRm8Hz/gCg3pJjT6q+o=
+		IAeL1nZD+nujOxmAz+JfDBksKQc=
 		</data>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/en.lproj/Localizable.strings</key>
 		<dict>
@@ -2367,7 +2367,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/Info.plist</key>
 		<data>
-		kJgpLcHxPXH7pshhsG3y7ZuB+lg=
+		C/BDGp2YtUUU1GHjwOy+pilL6Vs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -2411,7 +2411,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/SpreedlyStripeAPM</key>
 		<data>
-		oOUDWFgRZI+Q8dv9WbJ0Vqyo+70=
+		aoLVkx2V57w4harlmih7mFUQS7k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/Stripe_Stripe3DS2.bundle/Assets.car</key>
 		<data>
@@ -4715,7 +4715,7 @@
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/_CodeSignature/CodeResources</key>
 		<data>
-		iL17yGuzUfmwU/KT6HChrvtKRf0=
+		U/L6iNLqgvq5swvSZCJr/rUXt4M=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/en.lproj/Localizable.strings</key>
 		<dict>
@@ -4740,7 +4740,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
+			iodlndTtZAG8W89j69aBy0TBuVZXj1KlL1K4of7heQk=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Headers/SpreedlyStripeAPM-Swift.h</key>
@@ -4754,7 +4754,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cYY2vqKG3FSH0wMnNGgftEFq+G0+wAsaiWPEOvQYozg=
+			D4Esi4OdUa/ui3epLzH2io3AvcHf0jy4ENZAghtuT5U=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -4803,7 +4803,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dKRJEJoz8JlJLNHnVroBdY/1KjHs07ewwkx2PjxpTC8=
+			oeZhnUFQ7JIajsAPdQKQhYSL3fFcwIGU/GlKtbbjuhE=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Stripe_Stripe3DS2.bundle/Assets.car</key>
@@ -5574,7 +5574,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			sU11906s0U+cK5HxAXwHjNmmFN4e8KDdE9qvspDsEI0=
+			6pl2qsBFx0emSt+18YAbU9IBeIlv+fHKrMYzTORDJj4=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/Stripe_StripePaymentSheet.bundle/Info.plist</key>
@@ -7161,7 +7161,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			koeppnac0YTNujNGf9fm1Nk5ch/oohN6AJgI/NbcR/4=
+			57XvIodD0MYo+NLc1CmUSkLjgWU/udCYiEqGfTy6h5U=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyStripeAPM.framework/en.lproj/Localizable.strings</key>
@@ -7184,7 +7184,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			aX2GjxJLsSGdv/lj1/nV0NcAbV0LZB4AbMWoFVwXGrw=
+			4k+GsIrSZoIHZQjkfs59ZD0ibYNgINj4D3bA16JnFRs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -7261,7 +7261,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			s4hwc1qafTD+iNxQI8EowFOYwGU+C+gI2Mdu1Y8f1oQ=
+			tjDwqQnFqtHZdrUY333Ckh2KGTtfDkgmFdSx3rnu7cs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/Stripe_Stripe3DS2.bundle/Assets.car</key>
@@ -9619,7 +9619,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F1YuP0xpcdrAG/dpIm6pBefy5/il8VJO1jVlUp/h6GA=
+			lSv2msWKunf2Rypy8QUuIhpAHkJpkPVPH2sdshXJ0rk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyStripeAPM.framework/en.lproj/Localizable.strings</key>
