@@ -6,11 +6,11 @@
 	<dict>
 		<key>Headers/SpreedlyCore-Swift.h</key>
 		<data>
-		0aUjikD2zTLx0hQ/jDtisxzUeEY=
+		ptSXvSCWGAsXMuUReOPgbXsiIhY=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		wQi0Nrxzt9irOIYJ+WgQThEv4Cs=
+		yku84B35ex3JAHVyCsen5RtDgYQ=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -18,19 +18,19 @@
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		jCUtWC4RHojsNKAFX8WlHlmr0Uo=
+		lbXlc4MsP278I14PJ8uqUtvBZJc=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		FRo3g7HrVmz/faN+E7EnYN8m0ZU=
+		o6zFfCZd+UjtHA2LkLDz3X5isW0=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		0e0E+LnsjY6lmKYKLM913o/uvNs=
+		3ipK51LYw4Whl35zPxjV9sZFdfw=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		wf0JMPN2TN+Iqh8kR1RRjZioI74=
+		m9H+tZY3hy0fYYAJW/g/OIamxiw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -56,7 +56,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c29Bj0TxcqFDSxSKMYLYcZVTHjA+Jpj5c6Dv8TLEa+w=
+			gIWfHaBOGVIebo0Hov2UmhQinXiVZ+VlQuXBoYaR1Xk=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -70,28 +70,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3LIBq7G+uodvfrR6xM5yWX0dSm21uiuXfoF2QsmEMJU=
+			+1m3QvHfgjcE4p4ORuwbTSLHN5cA8d8wM/59IvBjEj4=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vp+2r3sQhRK2kTqPp/yPjr9cIAuKUtxjwq5BO1Ed6QU=
+			EWQUJ0kiDmJA2S/WViHq/8dZyR+tUMJnxkgQZ0E20kQ=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WhugxZNY6uh3UJvh/eHDVEbWo0SoJpFhsJhGDPHwED8=
+			yfyX6ZeqFW7Q9EyD8sVHVtspfCyFrq73p4ueMd2m6v0=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			0hEwXMrm8zWLgJQlUuati5ivvQRpcuNLvhuJWHWYBDI=
+			v4XlOyo0zXTxQP7n1vJQtxEy1hU2dykPk8WkEwKf7H8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

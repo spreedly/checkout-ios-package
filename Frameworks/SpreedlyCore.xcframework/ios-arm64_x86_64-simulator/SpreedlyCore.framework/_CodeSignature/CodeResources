@@ -6,11 +6,11 @@
 	<dict>
 		<key>Headers/SpreedlyCore-Swift.h</key>
 		<data>
-		yKckVp7iFVJYQIwXYf5o64QCcKQ=
+		E/0CbBtzirWx1ugTQzacmn96pgA=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		zMvHLe5/oSCtB8GrKbvlYjgLagg=
+		9uwE4KXUi2PrM8UrIWpJaFFYv1Q=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -18,19 +18,19 @@
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		k9nE/zMckMkZlkw7UIrzNh4or9U=
+		AcFSG5mDTFI86MUOKRALEb0EQQw=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		VgaZBVPfxAusq6Pq6Ay0tySqV84=
+		vtBB2IQ6IFgN4yIAOP/dSmI2ZgE=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		M7eUAggi4GgDjItEBlwhR94cJWg=
+		ZOHdXx8eViWacth7bDEzO281HDQ=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		04uHe+wKO03GVO7O7mS9D8bHgUY=
+		6eX6DCeN7KukKEXTW/RYxc/7NQM=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -38,19 +38,19 @@
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		kgh/hdPSrfhoQ2h8k5XZ+ZuRUVw=
+		hpT4wKtnULRVaHtuwUJ+R0T4iec=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		1t5X6L7XVkAZyNALFTIuow3u1hc=
+		xOnPMmNM1wJYyOhbccVfKhci5sg=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		kSUjkshdalpSZpKkfXLbSaHApEc=
+		qVQbxlFHUScOCWx6Ct8ywCydElk=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		xVTRFsxbjhbgvX3brvOiTOrD8bA=
+		bY4M1yExnzrSmCAd8tjCAztPHXs=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -76,7 +76,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qt3/8STVU53xVl5joJu3Yj9V1QZLHWH1NbOaEsdklTk=
+			m1gQ1JqTF9Xm9DI+noVB6WFH+TkeuA4fcY5DWmiZUgs=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -90,28 +90,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3eDlcMORCNY5fbDVeV1jI/QZ1WyJ5qkGzHG3p812Sk4=
+			hI6bnO546IYfaM74hHYUTuoSyr2v3oThcChRDgpIHRM=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			upsZ4VpMHWkq5ByG4QpgcWsxRqp0TYx3MeUcxaLqqUw=
+			vck03tIifoZhThayzd4e3KkPc9sDkmHiMPFokMY1BbI=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1f5YKL+7ivjXCmCwebJ9jWaDWXETngVgbZ3wGJaGe/c=
+			5eEjn8nb7Z6884EnTDswaNf3NrIvYpILnmMxPty3cGI=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xtEJw8/2pcelbv0IDTLqkbuiFvWAaE7AS0HVnkny4i8=
+			v3qFKJxRz+KyfAmG8iLGAQtUsN1Ofdj2OcXLjiHyNuo=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -125,28 +125,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XuqgZRsXpFBxe/sZx4KyaDDwr1STSBWNto/dZUrrZUc=
+			thRkQyN4vx72ERRJKm0n+He+ZmJUh/I97Q6iM9Ht45s=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZzNvGDkA1M2gls5bKmduURdACxclA6jeXuRRl3iBPvM=
+			kdV3VDC+iR4tG5RwM214z4AuqbYKYihOZiYlUlELJow=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QivEZnsU10jSgeR7DEy100m4iNimQ9WMGGbOhz1Y/d4=
+			WBOIej+aP0VuL1SU3rIFRDCmkzUYPpjoLIz9erp60Ro=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			21D/5GuUhz18nYpRTc3NgP51z37f8MkHa7csSz6u3BU=
+			ygmxA+NJ0WpljDo72TFdAl6QPtK0R7aXpKUT9yxg/U8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

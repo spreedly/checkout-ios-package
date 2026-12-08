@@ -1102,6 +1102,9 @@ extension SpreedlyCore::SPLEndpoints {
   public static var spreedlyBaseURL: Swift::String {
     get
   }
+  public static var spreedlyPaymentMethodsPath: Swift::String {
+    get
+  }
   public static var spreedlyTransactionPrefix: Swift::String {
     get
   }
@@ -1109,6 +1112,15 @@ extension SpreedlyCore::SPLEndpoints {
     get
   }
   public static func stripeRedirectURL(transactionToken: Swift::String) -> Swift::String
+  public static var pazeCheckoutHostSandboxPublic: Swift::String {
+    get
+  }
+  public static var pazeCheckoutHostUATPublic: Swift::String {
+    get
+  }
+  public static var pazeCheckoutHostProductionPublic: Swift::String {
+    get
+  }
 }
 @objc public enum CardNumberFormat : Swift::Int, Swift::CaseIterable, Swift::Sendable {
   case pretty = 0
@@ -1170,6 +1182,9 @@ public enum LogLevel : Swift::Int, Swift::CaseIterable, Swift::Comparable {
     get
   }
 }
+public struct LogSanitizer {
+  public static func sanitize(_ message: Swift::String) -> Swift::String
+}
 public protocol SpreedlyLogger : AnyObject {
   var minLogLevel: SpreedlyCore::LogLevel { get }
   func verbose(tag: Swift::String, message: Swift::String, error: (any Swift::Error)?)
@@ -1199,8 +1214,27 @@ public enum TelemetryEvents {
   public static func threedsStarted(flowType: Swift::String, gatewayType: Swift::String? = nil)
   public static func threedsFlowRouted(threedsType: Swift::String, gatewayType: Swift::String? = nil, hasManagedOrderToken: Swift::Bool)
   public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String, gatewayType: Swift::String? = nil, errorCode: Swift::String? = nil)
+  public static func pazeSetupCompleted(success: Swift::Bool, module: Swift::String = "paze")
+  public static func pazeButtonImpression(surface: Swift::String, module: Swift::String = "paze")
+  public static func pazeCheckoutPresented(surface: Swift::String, module: Swift::String = "paze")
+  public static func pazeCheckoutReview(durationMs: Swift::Int64 = -1, step: Swift::String = "review", module: Swift::String = "paze")
+  public static func pazeBackendCall(step: Swift::String, durationMs: Swift::Int64, module: Swift::String = "paze")
+  public static func pazeCheckoutCompleted(success: Swift::Bool, durationMs: Swift::Int64, module: Swift::String = "paze")
+  public static func pazeError(errorCode: Swift::String, step: Swift::String? = nil, failureSource: Swift::String? = nil, durationMs: Swift::Int64? = nil, errorType: Swift::String? = nil, module: Swift::String = "paze")
   public static func apmCheckoutCompleted(provider: Swift::String, paymentType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
   public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
+  public static func paypalReady(environment: Swift::String)
+  public static func paypalEligible(currency: Swift::String, country: Swift::String, paypalWallet: Swift::Bool, payLater: Swift::Bool, credit: Swift::Bool, venmo: Swift::Bool)
+  public static func paypalButtonTapped(fundingSource: Swift::String)
+  public static func paypalApproved(fundingSource: Swift::String, orderId: Swift::String, durationMs: Swift::Int64)
+  public static func paypalCancelled(fundingSource: Swift::String, durationMs: Swift::Int64)
+  public static func paypalError(fundingSource: Swift::String, errorCode: Swift::String, durationMs: Swift::Int64)
+  public static func paypalVaultStarted(usageType: Swift::String, rdaAvailable: Swift::Bool)
+  public static func paypalVaultApproved(durationMs: Swift::Int64)
+  public static func paypalVaultCancelled(source: Swift::String, durationMs: Swift::Int64)
+  public static func paypalVaultError(errorCode: Swift::String, durationMs: Swift::Int64)
+  public static func paypalVaultOrphanPaymentToken(durationMs: Swift::Int64)
+  public static func paypalRecurringCompleted(success: Swift::Bool, errorType: Swift::String?, durationMs: Swift::Int64)
   public static func securityCheckCompleted(isCompromised: Swift::Bool, signals: Swift::String, durationMs: Swift::Int64)
   public static func sdkInitBlocked(reason: Swift::String, signals: Swift::String)
   public static func deviceDataCollected(provider: Swift::String, success: Swift::Bool, durationMs: Swift::Int64, errorType: Swift::String? = nil)
@@ -1245,8 +1279,29 @@ extension SpreedlyCore::TelemetryEvents {
   @objc public static func threedsFlowRouted(threedsType: Swift::String, gatewayType: Swift::String?, hasManagedOrderToken: Swift::Bool)
   @objc public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String)
   @objc public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String, gatewayType: Swift::String?, errorCode: Swift::String?)
+  @objc public static func pazeSetupCompleted(success: Swift::Bool)
+  @objc public static func pazeCheckoutReview()
+  @objc public static func pazeCheckoutCompleted(success: Swift::Bool, durationMs: Swift::Int64)
+  @objc public static func pazeError(errorCode: Swift::String)
+  @objc public static func pazeBackendCall(step: Swift::String, durationMs: Swift::Int64)
+  @objc public static func pazeButtonImpression(surface: Swift::String)
+  @objc public static func pazeButtonImpression(surface: Swift::String, module: Swift::String)
+  @objc public static func pazeCheckoutPresented(surface: Swift::String)
+  @objc public static func pazeCheckoutPresented(surface: Swift::String, module: Swift::String)
   @objc public static func apmCheckoutCompleted(provider: Swift::String, paymentType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
   @objc public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
+  @objc public static func paypalReady(environment: Swift::String)
+  @objc public static func paypalEligible(currency: Swift::String, country: Swift::String, paypalWallet: Swift::Bool, payLater: Swift::Bool, credit: Swift::Bool, venmo: Swift::Bool)
+  @objc public static func paypalButtonTapped(fundingSource: Swift::String)
+  @objc public static func paypalApproved(fundingSource: Swift::String, orderId: Swift::String, durationMs: Swift::Int64)
+  @objc public static func paypalCancelled(fundingSource: Swift::String, durationMs: Swift::Int64)
+  @objc public static func paypalError(fundingSource: Swift::String, errorCode: Swift::String, durationMs: Swift::Int64)
+  @objc public static func paypalVaultStarted(usageType: Swift::String, rdaAvailable: Swift::Bool)
+  @objc public static func paypalVaultApproved(durationMs: Swift::Int64)
+  @objc public static func paypalVaultCancelled(source: Swift::String, durationMs: Swift::Int64)
+  @objc public static func paypalVaultError(errorCode: Swift::String, durationMs: Swift::Int64)
+  @objc public static func paypalVaultOrphanPaymentToken(durationMs: Swift::Int64)
+  @objc public static func paypalRecurringCompleted(success: Swift::Bool, errorType: Swift::String?, durationMs: Swift::Int64)
   @objc public static func securityCheckCompleted(isCompromised: Swift::Bool, signals: Swift::String, durationMs: Swift::Int64)
   @objc public static func sdkInitBlocked(reason: Swift::String, signals: Swift::String)
   @objc public static func deviceDataCollected(provider: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
@@ -1393,13 +1448,21 @@ extension SpreedlyCore::TelemetryEvents {
   @objc public var deviceData: Swift::String? {
     get
   }
+  @objc public var paymentMethodType: Swift::String? {
+    get
+  }
+  @objc public var providerDetails: (any SpreedlyCore::ProviderPaymentDetails)? {
+    get
+  }
   @objc public var failureDetails: SpreedlyCore::FailedDetails? {
     get
   }
   @objc public static func initial() -> SpreedlyCore::PaymentResult
   public static func success(token: Swift::String, paymentResponse: SpreedlyCore::PaymentMethodResponse?, shouldRetain: Swift::Bool? = false) -> SpreedlyCore::PaymentResult
   @objc public static func completed(token: Swift::String, nonce: Swift::String, deviceData: Swift::String?, state: Swift::String? = "pending") -> SpreedlyCore::PaymentResult
+  @objc(successWithToken:state:paymentMethodType:providerDetails:) public static func success(token: Swift::String?, state: Swift::String?, paymentMethodType: Swift::String?, providerDetails: (any SpreedlyCore::ProviderPaymentDetails)?) -> SpreedlyCore::PaymentResult
   @objc public static func canceled() -> SpreedlyCore::PaymentResult
+  @objc(canceledWithPaymentMethodType:) public static func canceled(paymentMethodType: Swift::String?) -> SpreedlyCore::PaymentResult
   @_spi(SpreedlySDKInternal) @objc public static func pending() -> SpreedlyCore::PaymentResult
   @_spi(SpreedlySDKInternal) @objc public static func statusUnknown(message: Swift::String) -> SpreedlyCore::PaymentResult
   @objc public static func failure(details: SpreedlyCore::FailedDetails) -> SpreedlyCore::PaymentResult
@@ -1408,6 +1471,8 @@ extension SpreedlyCore::TelemetryEvents {
   @objc public static func failed(from error: any Swift::Error) -> SpreedlyCore::PaymentResult
   public static func failed(errorType: SpreedlyCore::ErrorType, message: Swift::String? = nil, originalError: (any Swift::Error)? = nil, apiError: SpreedlyCore::SpreedlyApiError? = nil, statusCode: Foundation::NSNumber? = nil, validationErrors: [SpreedlyCore::PaymentValidationError] = [], rawErrorResponse: Swift::String? = nil) -> SpreedlyCore::PaymentResult
   @objc deinit
+}
+@objc public protocol ProviderPaymentDetails : ObjectiveC::NSObjectProtocol {
 }
 @objc public enum SpreedlyApiError : Swift::Int, Swift::CaseIterable {
   case accountInactive = 0

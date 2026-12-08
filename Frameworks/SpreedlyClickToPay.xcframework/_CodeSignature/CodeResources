@@ -4,21 +4,13 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>LICENSE</key>
-		<data>
-		NDX2AVb1wpjZKZjeqbY8J3FQsew=
-		</data>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
-		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Headers/SpreedlyClickToPay-Swift.h</key>
 		<data>
-		6fr5sfj+eSofjFCc/3VFJuZNoMY=
+		U6ka22YYaty//gz4TEpe1hPGECA=
 		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Info.plist</key>
 		<data>
-		8vI2OoDqHYAPMLG7v2jplxgveJc=
+		suxM+IDKvo6rdoBIG6mrfI7DBP4=
 		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -30,7 +22,7 @@
 		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		2RzMUVtq/Bbd0kn6qD6kbvfpyAg=
+		rG7Vio0mnItb8FGE1YGOTj3VCnE=
 		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
@@ -46,11 +38,11 @@
 		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/SpreedlyClickToPay</key>
 		<data>
-		wn7PhLPHvDhStFB/lOcYbdV+MaY=
+		Tlf5CwG4JtjRoNGcAmYHgA9nzb8=
 		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/_CodeSignature/CodeResources</key>
 		<data>
-		0QCEhUYXiFFyYdu7ONHLqGL4c7s=
+		KgvxtE851wD+rWnqr73GHMXBfWo=
 		</data>
 		<key>ios-arm64/SpreedlyClickToPay.framework/c2p-button-host.html</key>
 		<data>
@@ -69,13 +61,25 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		twz9/cgDFosFJlebBkhaEFNYTn4=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/DWARF/SpreedlyClickToPay</key>
+		<data>
+		DFo3dMI09XgstUmQQ1kQ1/r3coY=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyClickToPay.yml</key>
+		<data>
+		VV0rvNCtHwltEu/btudB/ikGIjM=
+		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Headers/SpreedlyClickToPay-Swift.h</key>
 		<data>
-		wuUxK0bGtxOWyPPopXnw84jpLGE=
+		RiLaoeCAjKJCwCXpNMCF1oA9mcY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Info.plist</key>
 		<data>
-		FfgU1V5vuSdY4KndUI7wZGHZ45Q=
+		lMmRSoFwJ95ITTERnTO6uSxZ18M=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -87,7 +91,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		dIEcRgQINjxYIbrrqzok0jJJZ/A=
+		dWBLg4HUpEl0jv9uHP2P7DXwQyo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -103,7 +107,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		7HRtCUq3TUqD8SFiWiCte9pkbLM=
+		2M5sarhxjpCj5QceylPei9TamiU=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
@@ -119,11 +123,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/SpreedlyClickToPay</key>
 		<data>
-		b7ERio/AABmwwETm8pVD+jnPs80=
+		xRmrMWBQZ+Emdzks8VrdL76h+D4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/_CodeSignature/CodeResources</key>
 		<data>
-		v36vJEIYoCW7QjavP3Ybff9n23s=
+		Pd+p0VaXvfHfLKtynGCX6tpKfM8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/c2p-button-host.html</key>
 		<data>
@@ -142,35 +146,37 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		twz9/cgDFosFJlebBkhaEFNYTn4=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/DWARF/SpreedlyClickToPay</key>
+		<data>
+		/yGDERHJqkCuFKFGrHhJjThwDoA=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyClickToPay.yml</key>
+		<data>
+		riNnP27bqxBc4KmZVapIgiPF8ho=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlyClickToPay.yml</key>
+		<data>
+		z9m1/kwU5mY1aDjpvR+O28G8QU8=
+		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>LICENSE</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			2fOb5bs7rjpLv3OJGMGNZ2jbDwkbds/h+KCk+LWD540=
-			</data>
-		</dict>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
-			</data>
-		</dict>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Headers/SpreedlyClickToPay-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9zrn3Vq9OkGzatDJXB+ib6GWQICZB2fj6IX/RvdN4xk=
+			EGEqVL7mpA7TLCO8nQ6sYS77jMpDKXgr/PPDnQGBEoE=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rgrIPDBGqhiZDXiGICk+oVERXcP8wVUFEuy7O1T5YYo=
+			MdQVgCtSZpxwbM94SHZRVQ+2RjNFge/kdM0f6nEh+sQ=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -191,7 +197,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			VTYRoR9qmQY3LSKdG5p9BQmGmRn23HXtuaNrD/hXRKE=
+			22qDtKqUBun679Xo4mhHa/wdJJ+o3UDoz3oM26KyFPY=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.swiftinterface</key>
@@ -219,14 +225,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ui0U2FEziw9tBV6DeWNSG1aHSqFjrIMqdnGtR/DHwyU=
+			wivOKDrhP0/0iXgTz5ucGm3VBFD1jDohbO/pVzhNlII=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyClickToPay.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1UBcNQn5OitqHvYym+pdrqQT/tdruUv6LIYzSFtrOn8=
+			Rn9Tu0wYe+vxtodA+SV9bTZZTIqeLNtM6cCZYML1e7k=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyClickToPay.framework/c2p-button-host.html</key>
@@ -252,18 +258,39 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Jf1oauUnR9rxBL+7XZq9AEmIeoecQZZfhQHIev0gtYg=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/DWARF/SpreedlyClickToPay</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			SjBUEe4Jaya6TVpa1kSKOcx1zG2V+HvnH9MHeq9fQXY=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyClickToPay.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			NnVzxI2AlKKBTLfX+ykvYyoS0bzWyCRPkuBwj/xApSU=
+			</data>
+		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Headers/SpreedlyClickToPay-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qHxsCUxMncQ7uYAzCabdnft93D/lHUnujx8A3fft/aA=
+			jZBa0gEvna8UO6Yp3qk5Q+WUEszBjWK8a22+zBSSHaI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XzogynmIIL6syyuGkc021bKcfgJ/p0fd9QozJ8g2M7g=
+			FWAYtcv37mZOOf6cE8QUFfabTYQWQtjVXCIINEHqV3s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -284,7 +311,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dEzfYrlgmxSR3l5CQZA09lkt5j5v3Viun5xbrJNJyrM=
+			gLFI93q6l1TwO5N3NTLC8UfhleQk3CKlK6LblUOrKOY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
@@ -312,7 +339,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			1tq3L6gtRUH5PRzkB3GIJPLGjaVqOyNIeqT7m3wdpgY=
+			FNX6qnM3LraRQCvngOSQrfYKWl59nOLEbj82ReCf9DA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/Modules/SpreedlyClickToPay.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
@@ -340,14 +367,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HZ444Kf4S4nhWeSEmZenc+lx2DdZBVg2SoRsDGq/gas=
+			8zRDDrHwIbcREE5fMzF3icKwsRzuPzXLt5uS4pVRpWI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VFcsOg/OLBdLBPy1HdwsrHq4DLNm4wHYHhW8vZox5Q8=
+			E1/weG6WWoz/y9VwTe8Lhztbry44SsTB3SpDuD+mbqQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyClickToPay.framework/c2p-button-host.html</key>
@@ -372,6 +399,34 @@
 			</data>
 			<key>optional</key>
 			<true/>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Jf1oauUnR9rxBL+7XZq9AEmIeoecQZZfhQHIev0gtYg=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/DWARF/SpreedlyClickToPay</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Z/QeEm9nShpca3PsGA6PnwGOY44xvUQoJmPpRxESNgY=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyClickToPay.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			OG4qdGmUCWu4po3NjC21rY6GMavbDJJC+0i/yfwXryw=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyClickToPay.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlyClickToPay.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			XyCqKcwI9BlpmWZtXrisVLed/Tnm+wVdue9GqH+Bb48=
+			</data>
 		</dict>
 	</dict>
 	<key>rules</key>

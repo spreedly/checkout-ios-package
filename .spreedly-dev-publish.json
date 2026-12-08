@@ -1,0 +1,10 @@
+{
+  "pkg_tag": "1.9.0-dev.20261208.2",
+  "pkg_branch": "sync/v1.9.0-dev.20261208.2",
+  "version": "1.9.0",
+  "sdk_sha": "35faa8b882c8f41dd999e4ca963f4bfee9a003fc",
+  "build_run_url": "https://github.com/spreedly/checkout-ios-sdk/actions/runs/48135075336",
+  "source_branch": "HC-1642-iOS-PPCP-Venmo-VenmoClient",
+  "prepared_at": "2026-12-08T19:49:25Z",
+  "status": "prepared_awaiting_publish"
+}

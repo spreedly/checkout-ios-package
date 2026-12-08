@@ -671,6 +671,7 @@ SWIFT_CLASS("_TtC12SpreedlyCore23PaymentProcessingResult")
 @end
 
 @class NSDictionary;
+@protocol ProviderPaymentDetails;
 /// Represents the various states and outcomes of a payment process.
 /// This class works with both Swift and Objective-C, providing
 /// a unified API for payment result handling.
@@ -776,6 +777,14 @@ SWIFT_CLASS("_TtC12SpreedlyCore13PaymentResult")
 /// May be nil if device data collection failed (non-fatal).
 /// Only present for Braintree payment flows.
 @property (nonatomic, readonly, copy) NSString * _Nullable deviceData;
+/// Stable payment-method type for provider flows that publish through the generic
+/// <code>success(token:state:paymentMethodType:providerDetails:)</code> overload
+/// (for example <code>paypal_ppcp</code>). Nil for card tokenization and Braintree nonce results.
+@property (nonatomic, readonly, copy) NSString * _Nullable paymentMethodType;
+/// Provider-specific data for the flow that produced this result, or nil when the flow
+/// has none. Each optional module ships its own <code>ProviderPaymentDetails</code> implementation
+/// (for example <code>PayPalPaymentDetails</code> in SpreedlyPayPal); check its type before reading fields.
+@property (nonatomic, readonly, strong) id <ProviderPaymentDetails> _Nullable providerDetails;
 /// Detailed failure information (only available for failed payments).
 @property (nonatomic, readonly, strong) FailedDetails * _Nullable failureDetails;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
@@ -794,8 +803,30 @@ SWIFT_CLASS("_TtC12SpreedlyCore13PaymentResult")
 /// \param state Transaction state (typically “pending” for Braintree flows)
 ///
 + (PaymentResult * _Nonnull)completedWithToken:(NSString * _Nonnull)token nonce:(NSString * _Nonnull)nonce deviceData:(NSString * _Nullable)deviceData state:(NSString * _Nullable)state SWIFT_WARN_UNUSED_RESULT;
+/// Creates a successful payment result for an optional provider module.
+/// Use this when success carries a <code>paymentMethodType</code> and optional
+/// <code>providerDetails</code>. Card tokenization continues to use
+/// <code>success(token:paymentResponse:shouldRetain:)</code>. Braintree continues to use
+/// <code>completed(token:nonce:deviceData:state:)</code>.
+/// \param token Optional correlation token (for example a Spreedly transaction token). May be nil.
+///
+/// \param state Transaction state the publisher knows (for example <code>"succeeded"</code>).
+///
+/// \param paymentMethodType Stable type string owned by the publishing module.
+///
+/// \param providerDetails Module-owned payload, or nil when the flow has none.
+///
++ (PaymentResult * _Nonnull)successWithToken:(NSString * _Nullable)token state:(NSString * _Nullable)state paymentMethodType:(NSString * _Nullable)paymentMethodType providerDetails:(id <ProviderPaymentDetails> _Nullable)providerDetails SWIFT_WARN_UNUSED_RESULT;
 /// Creates a canceled payment result.
 + (PaymentResult * _Nonnull)canceled SWIFT_WARN_UNUSED_RESULT;
+/// Creates a canceled payment result that records which flow the buyer abandoned.
+/// Subscribers on the shared result stream see cancels from every module, so a publisher that
+/// knows its flow should say so; without it a merchant cannot tell a card cancel from a
+/// PPCP vault cancel.
+/// \param paymentMethodType Stable type string owned by the publishing module
+/// (for example <code>paypal_ppcp</code>), or nil when the publisher has none.
+///
++ (PaymentResult * _Nonnull)canceledWithPaymentMethodType:(NSString * _Nullable)paymentMethodType SWIFT_WARN_UNUSED_RESULT;
 /// SDK-internal: Apple Pay sheet closed before the merchant’s <code>processPayment</code> answered.
 + (PaymentResult * _Nonnull)pending SWIFT_WARN_UNUSED_RESULT;
 /// SDK-internal: the merchant’s <code>processPayment</code> did not answer in time; outcome unknown.
@@ -819,6 +850,13 @@ SWIFT_CLASS("_TtC12SpreedlyCore22PaymentValidationError")
 - (nonnull instancetype)initWithFieldName:(NSString * _Nonnull)fieldName errorKey:(NSString * _Nullable)errorKey errorMessage:(NSString * _Nullable)errorMessage OBJC_DESIGNATED_INITIALIZER;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
+@end
+
+/// Provider-specific data attached to <code>PaymentResult/providerDetails</code>.
+/// Optional modules implement this with their own type so SpreedlyCore never has to know
+/// about a specific provider. Implementations must keep identifiers out of <code>description</code>.
+SWIFT_PROTOCOL("_TtP12SpreedlyCore22ProviderPaymentDetails_")
+@protocol ProviderPaymentDetails <NSObject>
 @end
 
 /// Identifies the integration surface using the Spreedly checkout SDK.
@@ -1440,8 +1478,29 @@ SWIFT_CLASS("_TtC12SpreedlyCore27SpreedlyTelemetryObjCBridge")
 + (void)threedsFlowRoutedWithThreedsType:(NSString * _Nonnull)threedsType gatewayType:(NSString * _Nullable)gatewayType hasManagedOrderToken:(BOOL)hasManagedOrderToken;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome gatewayType:(NSString * _Nullable)gatewayType errorCode:(NSString * _Nullable)errorCode;
++ (void)pazeSetupCompletedWithSuccess:(BOOL)success;
++ (void)pazeCheckoutReview;
++ (void)pazeCheckoutCompletedWithSuccess:(BOOL)success durationMs:(int64_t)durationMs;
++ (void)pazeErrorWithErrorCode:(NSString * _Nonnull)errorCode;
++ (void)pazeBackendCallWithStep:(NSString * _Nonnull)step durationMs:(int64_t)durationMs;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
 + (void)apmCheckoutCompletedWithProvider:(NSString * _Nonnull)provider paymentType:(NSString * _Nonnull)paymentType success:(BOOL)success durationMs:(int64_t)durationMs;
 + (void)offsitePaymentCompletedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType success:(BOOL)success durationMs:(int64_t)durationMs;
++ (void)paypalReadyWithEnvironment:(NSString * _Nonnull)environment;
++ (void)paypalEligibleWithCurrency:(NSString * _Nonnull)currency country:(NSString * _Nonnull)country paypalWallet:(BOOL)paypalWallet payLater:(BOOL)payLater credit:(BOOL)credit venmo:(BOOL)venmo;
++ (void)paypalButtonTappedWithFundingSource:(NSString * _Nonnull)fundingSource;
++ (void)paypalApprovedWithFundingSource:(NSString * _Nonnull)fundingSource orderId:(NSString * _Nonnull)orderId durationMs:(int64_t)durationMs;
++ (void)paypalCancelledWithFundingSource:(NSString * _Nonnull)fundingSource durationMs:(int64_t)durationMs;
++ (void)paypalErrorWithFundingSource:(NSString * _Nonnull)fundingSource errorCode:(NSString * _Nonnull)errorCode durationMs:(int64_t)durationMs;
++ (void)paypalVaultStartedWithUsageType:(NSString * _Nonnull)usageType rdaAvailable:(BOOL)rdaAvailable;
++ (void)paypalVaultApprovedWithDurationMs:(int64_t)durationMs;
++ (void)paypalVaultCancelledWithSource:(NSString * _Nonnull)source durationMs:(int64_t)durationMs;
++ (void)paypalVaultErrorWithErrorCode:(NSString * _Nonnull)errorCode durationMs:(int64_t)durationMs;
++ (void)paypalVaultOrphanPaymentTokenWithDurationMs:(int64_t)durationMs;
++ (void)paypalRecurringCompletedWithSuccess:(BOOL)success errorType:(NSString * _Nullable)errorType durationMs:(int64_t)durationMs;
 + (void)securityCheckCompletedWithIsCompromised:(BOOL)isCompromised signals:(NSString * _Nonnull)signals durationMs:(int64_t)durationMs;
 + (void)sdkInitBlockedWithReason:(NSString * _Nonnull)reason signals:(NSString * _Nonnull)signals;
 + (void)deviceDataCollectedWithProvider:(NSString * _Nonnull)provider success:(BOOL)success durationMs:(int64_t)durationMs;

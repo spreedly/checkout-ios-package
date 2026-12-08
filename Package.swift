@@ -20,6 +20,7 @@ let package = Package(
         .library(name: "SpreedlyClickToPay", targets: ["SpreedlyClickToPay"]),
         .library(name: "SpreedlyApplePay", targets: ["SpreedlyApplePay"]),
         .library(name: "SpreedlyPaze", targets: ["SpreedlyPaze"]),
+        .library(name: "SpreedlyPayPal", targets: ["SpreedlyPayPal"]),
     ],
     targets: [
         .binaryTarget(name: "SpreedlyCore", path: "./Frameworks/SpreedlyCore.xcframework"),
@@ -31,5 +32,6 @@ let package = Package(
         .binaryTarget(name: "SpreedlyClickToPay", path: "./Frameworks/SpreedlyClickToPay.xcframework"),
         .binaryTarget(name: "SpreedlyApplePay", path: "./Frameworks/SpreedlyApplePay.xcframework"),
         .binaryTarget(name: "SpreedlyPaze", path: "./Frameworks/SpreedlyPaze.xcframework"),
+        .binaryTarget(name: "SpreedlyPayPal", path: "./Frameworks/SpreedlyPayPal.xcframework"),
     ]
 )
