@@ -4,17 +4,9 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>LICENSE</key>
-		<data>
-		NDX2AVb1wpjZKZjeqbY8J3FQsew=
-		</data>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
-		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/Info.plist</key>
 		<data>
-		xWGw8DPe6F/sQ+pIf6DYh+kgWjY=
+		BIKupiu5rJiZtYeHqG+mXoF++bA=
 		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -38,15 +30,27 @@
 		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/SpreedlySecurity</key>
 		<data>
-		/Vj9iejm279qDFG0RZAWJbq5VPg=
+		Dc2l9+MLj4pQXu68NYJxhEWp6LY=
 		</data>
 		<key>ios-arm64/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<data>
-		HmMzLOPmzEIWtF9oEWECh4aMh9Q=
+		VLozkcYeFc06HFnECSLFc5uMWIM=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		fVrHRF38LgpwzHiAva6RWEYWH5M=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/DWARF/SpreedlySecurity</key>
+		<data>
+		RgaZ6eTHbsYrFhuRMSX0vqpe6a0=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlySecurity.yml</key>
+		<data>
+		1UpuAmeTNC84LrC5EMxrzd/VXa4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Info.plist</key>
 		<data>
-		4UzThg7Ljlqaar4BspVZHPg/36A=
+		rG7h3ItOD1FYsoLhwcr0zwNrtPA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -86,34 +90,36 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/SpreedlySecurity</key>
 		<data>
-		iChjAo7uPOFW4a3Q5ktnkMHeOJ0=
+		VO9ou3eNkX/mygy5C4A+F459oH8=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<data>
-		I1U6MvM6Rng6tAslhmODE5hFyKM=
+		hRpo5PHpbRXjUI1jyDegGLnOzoQ=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		fVrHRF38LgpwzHiAva6RWEYWH5M=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/DWARF/SpreedlySecurity</key>
+		<data>
+		kg/wpV3XE72XfJuk3JsIfH7HmSk=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlySecurity.yml</key>
+		<data>
+		LWn1qOvMOClKDiVE3yQSbZNLt9c=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlySecurity.yml</key>
+		<data>
+		GFGhJBRQbOZNVvLDrL5F2ysmvHA=
 		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>LICENSE</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			2fOb5bs7rjpLv3OJGMGNZ2jbDwkbds/h+KCk+LWD540=
-			</data>
-		</dict>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
-			</data>
-		</dict>
 		<key>ios-arm64/SpreedlySecurity.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			njTMkLqR170cHDy+/JXQ9Tfj/zqeX/oftpW3lb3iGpc=
+			H5xq8v0HN8dUZc7nApaf6HBVqxwGf7dfkW+YDgvfNRo=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -155,21 +161,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wNH5HBVC+MD35oVK1srYf5uGNyE2pZeC4Ik6PzALIIU=
+			dOyKShcM6+q+9jJ1hm7U/HIHDsSnyqcn34HnCKhMsJ8=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pG7FAJzmKtyZfJtk0dM18c2b/kLp6rXiQlikW5f+q5s=
+			bXq4QWjmp0ujBMJ02c7WuSwxkgqBoxWazYBpBLE/X90=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Ulc9p9QBsm9MxNvLSYD9NaIYOQjuLablb4XX9v53qnA=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/DWARF/SpreedlySecurity</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			mBWheDESwsAE0CFu1MLuVtVsK42BAoNK0WsTz9iwC70=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlySecurity.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			gzggXPZlKyHRZIggSu6HWIfjerU5NoyXdH5GHMZ7s8k=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ow+7GKAoqTNUvX47JbB5fNtpHfHSK24ScIBgSsCO6Do=
+			XyWy0rYjVAEn3w/9cGZYqN4OcQl2oOWGIRX1G/EixLE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -239,14 +266,42 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N07FwUsg2NkWsyaXmx5ZftJsRcgiHpzPuTcA0gvF+eE=
+			AVhUP+Z6Ga7Bd0Aron2kZ+OG1/Pp+13Mij5/ZLQnnPI=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlySecurity.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EvTXlhWSy1zmYZNzbg4oJM/2+oc5bZ/EqU6l6YRZS3k=
+			bFYvLTUidmjVUjmNkQKQLuXKP/L8P4ii8FV4ylZcB8I=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Ulc9p9QBsm9MxNvLSYD9NaIYOQjuLablb4XX9v53qnA=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/DWARF/SpreedlySecurity</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			4BgMQN/Ith05wvQnMSCanPpGrxlwiTIpm/Mlx7KDG8o=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlySecurity.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			YY3UBHAJAGQCxbLb6bp8puZ1SNKpGo9ZJZHGuXuwdRg=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlySecurity.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlySecurity.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			QOY7TSxG6priVuo3bQ3KiGtcErJ43Db32J2iZxRtzrQ=
 			</data>
 		</dict>
 	</dict>
