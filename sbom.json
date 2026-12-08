@@ -1,15 +1,15 @@
 {
   "bomFormat": "CycloneDX",
   "specVersion": "1.5",
-  "serialNumber": "urn:uuid:55273e21-6cff-4cbe-8096-715c64309af0",
+  "serialNumber": "urn:uuid:7bf29e06-b811-4a02-91b1-8737c73e5daf",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-25T16:44:08Z",
+    "timestamp": "2026-12-08T09:52:18Z",
     "tools": {
       "components": [
         {
           "type": "application",
-          "name": "tag-release.yml",
+          "name": "sync-package-publish.sh",
           "version": "2.0"
         }
       ]
@@ -18,8 +18,8 @@
       "type": "library",
       "bom-ref": "spreedly-ios-sdk",
       "name": "Spreedly iOS SDK",
-      "version": "1.8.0",
-      "purl": "pkg:swift/github.com/spreedly/checkout-ios-package@1.8.0",
+      "version": "1.8.0-dev.20261208.1",
+      "purl": "pkg:swift/github.com/spreedly/checkout-ios-package@1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -37,7 +37,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlyApplePay",
       "name": "SpreedlyApplePay",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -51,7 +51,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "746e8c5356bd1f2301155158bcbd7715dedfb592e358fcc600d1cfaa7090a815"
+          "content": "d00464c097bc1a2e9eb5b07f1bb8ef759cdbab1d944e472d1be631d0d785e530"
         }
       ]
     },
@@ -59,7 +59,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlyBraintree",
       "name": "SpreedlyBraintree",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -73,7 +73,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "9c1c1f662a647aec017526f9d54c28009042cdf88e0300578a792af8b5649069"
+          "content": "eeabbbc0188bc08ef8d4a7fdab9fe03236dccf8be32eb11215534bcf4d5cdc92"
         }
       ]
     },
@@ -81,7 +81,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlyClickToPay",
       "name": "SpreedlyClickToPay",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -95,7 +95,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a6206572dfbd5b05a3e80b71fb627ec34b184b5b232bb80d245bf7e78b601eb7"
+          "content": "4ece390975aa0b0e5bc22a0c716097a00468e8a8009bb54cb2c2dd2b3218f7d9"
         }
       ]
     },
@@ -103,7 +103,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlyCore",
       "name": "SpreedlyCore",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -117,7 +117,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "6f90f6bd0f6f3c2682fae8569353705255d133e81c80ae016afcdb1cda6e8eb5"
+          "content": "c7a52d0a194495e17a92bdf0ab7eed585dfe999e556ce8f4b81f134987b4ebcf"
         }
       ]
     },
@@ -125,7 +125,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlySecurity",
       "name": "SpreedlySecurity",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -139,7 +139,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "b71ad2296907a53c92f3d02e31c5d5d30b8be4feb6b0f60614d3724743bc4bf9"
+          "content": "f4d9ea023581ad25ea216f889c6edc87703f1f6345dc542f103e92a5654ad7de"
         }
       ]
     },
@@ -147,7 +147,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlyStripeAPM",
       "name": "SpreedlyStripeAPM",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -161,7 +161,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f896a2407edc9f1d0f6caaaaf2a82cb9699a998c0ed700e6f1452dd0038eecfc"
+          "content": "2e30da5d3e7f6a362669e68339d99fbb27a7876884cd0d77d924423565a53061"
         }
       ]
     },
@@ -169,7 +169,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlyStripeRadar",
       "name": "SpreedlyStripeRadar",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -183,7 +183,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "211070cd532d5f65fa4e8223cd86a237e74b05871142a280c5b2259540865472"
+          "content": "aa8e5c03da8aeda624c72e3dc592428f5bb0ce0786192c35c4c0f01e240d0a1e"
         }
       ]
     },
@@ -191,7 +191,7 @@
       "type": "framework",
       "bom-ref": "framework:SpreedlyUI",
       "name": "SpreedlyUI",
-      "version": "1.8.0",
+      "version": "1.8.0-dev.20261208.1",
       "supplier": {
         "name": "Spreedly"
       },
@@ -205,7 +205,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3b14cafeca05b4a693ceb7135ea3da14d6ea6fcf169c365637a308ca6575fc1a"
+          "content": "aea9aabcb45ed2e1bfa9d9e2b7a7bbe936f5f1acde058eb0283f7ee96d61f9a5"
         }
       ]
     },

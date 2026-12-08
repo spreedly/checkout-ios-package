@@ -61,6 +61,7 @@ import _SwiftConcurrencyShims
   @_Concurrency::MainActor @preconcurrency public let hasBeenTouched: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public let fieldType: SpreedlyCore::FormFieldType
   @_Concurrency::MainActor @preconcurrency public let yearFormat: SpreedlyUI::YearFormat
+  @_Concurrency::MainActor @preconcurrency public let merchantErrorMessage: Swift::String?
   @_Concurrency::MainActor @preconcurrency public let content: (@escaping (Swift::Bool) -> Swift::Void, @escaping () -> Swift::Void) -> Content
   @_Concurrency::MainActor @preconcurrency public var isValid: Swift::Bool {
     get
@@ -71,7 +72,7 @@ import _SwiftConcurrencyShims
   @_Concurrency::MainActor @preconcurrency public var hasValue: Swift::Bool {
     get
   }
-  @_Concurrency::MainActor @preconcurrency public init(fieldId: Swift::String, title: Swift::String? = nil, isRequired: Swift::Bool = false, isDisabled: Swift::Bool = false, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, displayText: Swift::String, hasBeenTouched: Swift::Bool, fieldType: SpreedlyCore::FormFieldType, yearFormat: SpreedlyUI::YearFormat = .fourDigit, @SwiftUICore::ViewBuilder content: @escaping (@escaping (Swift::Bool) -> Swift::Void, @escaping () -> Swift::Void) -> Content)
+  @_Concurrency::MainActor @preconcurrency public init(fieldId: Swift::String, title: Swift::String? = nil, isRequired: Swift::Bool = false, isDisabled: Swift::Bool = false, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, displayText: Swift::String, hasBeenTouched: Swift::Bool, fieldType: SpreedlyCore::FormFieldType, yearFormat: SpreedlyUI::YearFormat = .fourDigit, merchantErrorMessage: Swift::String? = nil, @SwiftUICore::ViewBuilder content: @escaping (@escaping (Swift::Bool) -> Swift::Void, @escaping () -> Swift::Void) -> Content)
   @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
     get
   }
@@ -353,6 +354,7 @@ extension SwiftUICore::View {
   @_Concurrency::MainActor @preconcurrency public let title: Swift::String?
   @_Concurrency::MainActor @preconcurrency public let isRequired: Swift::Bool
   @_Concurrency::MainActor @preconcurrency public let requiredMessage: Swift::String?
+  @_Concurrency::MainActor @preconcurrency public let merchantErrorMessage: Swift::String?
   @_Concurrency::MainActor @preconcurrency public let keyboardType: UIKit::UIKeyboardType
   @_Concurrency::MainActor @preconcurrency public let textContentType: UIKit::UITextContentType?
   @_Concurrency::MainActor @preconcurrency public let enableAutofill: Swift::Bool
@@ -379,8 +381,8 @@ extension SwiftUICore::View {
   @_Concurrency::MainActor @preconcurrency public var hasValue: Swift::Bool {
     get
   }
-  @_Concurrency::MainActor @preconcurrency public init(type: SpreedlyCore::FormFieldType = .firstName, title: Swift::String? = nil, isRequired: Swift::Bool = false, placeholder: Swift::String? = nil, requiredMessage: Swift::String? = nil, keyboardType: UIKit::UIKeyboardType? = nil, textContentType: UIKit::UITextContentType? = nil, enableAutofill: Swift::Bool = true, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, darkTheme: (any SpreedlyUI::SpreedlyTheme)? = nil, yearFormat: SpreedlyUI::YearFormat = .fourDigit, onValidationChange: ((Swift::Bool) -> Swift::Void)? = nil, onSubmit: (() -> Swift::Void)? = nil, submitLabel: SpreedlyUI::SpreedlySubmitLabel? = nil, shouldFocus: Swift::Bool = false, onFocus: (() -> Swift::Void)? = nil, onFocusChanged: ((Swift::Bool) -> Swift::Void)? = nil, onFieldStateChange: ((SpreedlyUI::HostedFieldState) -> Swift::Void)? = nil, onInputLength: ((Swift::Int) -> Swift::Void)? = nil, onChange: ((Swift::String) -> Swift::Void)? = nil, trailingIcon: ((SpreedlyUI::CardType) -> SwiftUICore::AnyView)? = nil, forceMaskOnLifecycleStop: Swift::Bool = true, initialText: Swift::String? = nil)
-  @_Concurrency::MainActor @preconcurrency public init(type: SpreedlyCore::FormFieldType = .firstName, title: Swift::String? = nil, isRequired: Swift::Bool = false, placeholder: Swift::String? = nil, requiredMessage: Swift::String? = nil, keyboardType: UIKit::UIKeyboardType? = nil, textContentType: UIKit::UITextContentType? = nil, enableAutofill: Swift::Bool = true, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, darkTheme: (any SpreedlyUI::SpreedlyTheme)? = nil, onValidationChange: ((Swift::Bool) -> Swift::Void)? = nil, onSubmit: (() -> Swift::Void)? = nil, submitLabel: SpreedlyUI::SpreedlySubmitLabel? = nil, shouldFocus: Swift::Bool = false, onFocus: (() -> Swift::Void)? = nil, onFocusChanged: ((Swift::Bool) -> Swift::Void)? = nil, onFieldStateChange: ((SpreedlyUI::HostedFieldState) -> Swift::Void)? = nil, onInputLength: ((Swift::Int) -> Swift::Void)? = nil, onChange: ((Swift::String) -> Swift::Void)? = nil, trailingIcon: ((SpreedlyUI::CardType) -> SwiftUICore::AnyView)? = nil, forceMaskOnLifecycleStop: Swift::Bool = true, initialText: Swift::String? = nil)
+  @_Concurrency::MainActor @preconcurrency public init(type: SpreedlyCore::FormFieldType = .firstName, title: Swift::String? = nil, isRequired: Swift::Bool = false, placeholder: Swift::String? = nil, requiredMessage: Swift::String? = nil, keyboardType: UIKit::UIKeyboardType? = nil, textContentType: UIKit::UITextContentType? = nil, enableAutofill: Swift::Bool = true, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, darkTheme: (any SpreedlyUI::SpreedlyTheme)? = nil, yearFormat: SpreedlyUI::YearFormat = .fourDigit, onValidationChange: ((Swift::Bool) -> Swift::Void)? = nil, onSubmit: (() -> Swift::Void)? = nil, submitLabel: SpreedlyUI::SpreedlySubmitLabel? = nil, shouldFocus: Swift::Bool = false, onFocus: (() -> Swift::Void)? = nil, onFocusChanged: ((Swift::Bool) -> Swift::Void)? = nil, onFieldStateChange: ((SpreedlyUI::HostedFieldState) -> Swift::Void)? = nil, onInputLength: ((Swift::Int) -> Swift::Void)? = nil, onChange: ((Swift::String) -> Swift::Void)? = nil, trailingIcon: ((SpreedlyUI::CardType) -> SwiftUICore::AnyView)? = nil, forceMaskOnLifecycleStop: Swift::Bool = true, initialText: Swift::String? = nil, merchantErrorMessage: Swift::String? = nil)
+  @_Concurrency::MainActor @preconcurrency public init(type: SpreedlyCore::FormFieldType = .firstName, title: Swift::String? = nil, isRequired: Swift::Bool = false, placeholder: Swift::String? = nil, requiredMessage: Swift::String? = nil, keyboardType: UIKit::UIKeyboardType? = nil, textContentType: UIKit::UITextContentType? = nil, enableAutofill: Swift::Bool = true, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, darkTheme: (any SpreedlyUI::SpreedlyTheme)? = nil, onValidationChange: ((Swift::Bool) -> Swift::Void)? = nil, onSubmit: (() -> Swift::Void)? = nil, submitLabel: SpreedlyUI::SpreedlySubmitLabel? = nil, shouldFocus: Swift::Bool = false, onFocus: (() -> Swift::Void)? = nil, onFocusChanged: ((Swift::Bool) -> Swift::Void)? = nil, onFieldStateChange: ((SpreedlyUI::HostedFieldState) -> Swift::Void)? = nil, onInputLength: ((Swift::Int) -> Swift::Void)? = nil, onChange: ((Swift::String) -> Swift::Void)? = nil, trailingIcon: ((SpreedlyUI::CardType) -> SwiftUICore::AnyView)? = nil, forceMaskOnLifecycleStop: Swift::Bool = true, initialText: Swift::String? = nil, merchantErrorMessage: Swift::String? = nil)
   @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
     get
   }
@@ -393,13 +395,17 @@ extension SwiftUICore::View {
   public typealias Body = @_opaqueReturnTypeOf("$s10SpreedlyUI12SPLTextFieldV4bodyQrvp", 0) __
 }
 extension SpreedlyUI::SPLTextField {
-  @_Concurrency::MainActor @preconcurrency public init<Trailing>(type: SpreedlyCore::FormFieldType = .firstName, title: Swift::String? = nil, isRequired: Swift::Bool = false, placeholder: Swift::String? = nil, requiredMessage: Swift::String? = nil, keyboardType: UIKit::UIKeyboardType? = nil, textContentType: UIKit::UITextContentType? = nil, enableAutofill: Swift::Bool = true, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, darkTheme: (any SpreedlyUI::SpreedlyTheme)? = nil, yearFormat: SpreedlyUI::YearFormat = .fourDigit, onValidationChange: ((Swift::Bool) -> Swift::Void)? = nil, onSubmit: (() -> Swift::Void)? = nil, submitLabel: SpreedlyUI::SpreedlySubmitLabel? = nil, shouldFocus: Swift::Bool = false, onFocus: (() -> Swift::Void)? = nil, onFocusChanged: ((Swift::Bool) -> Swift::Void)? = nil, onFieldStateChange: ((SpreedlyUI::HostedFieldState) -> Swift::Void)? = nil, onInputLength: ((Swift::Int) -> Swift::Void)? = nil, onChange: ((Swift::String) -> Swift::Void)? = nil, initialText: Swift::String? = nil, @SwiftUICore::ViewBuilder trailingIcon: @escaping (SpreedlyUI::CardType) -> Trailing) where Trailing : SwiftUICore::View
+  @_Concurrency::MainActor @preconcurrency public init<Trailing>(type: SpreedlyCore::FormFieldType = .firstName, title: Swift::String? = nil, isRequired: Swift::Bool = false, placeholder: Swift::String? = nil, requiredMessage: Swift::String? = nil, keyboardType: UIKit::UIKeyboardType? = nil, textContentType: UIKit::UITextContentType? = nil, enableAutofill: Swift::Bool = true, theme: (any SpreedlyUI::SpreedlyTheme)? = nil, darkTheme: (any SpreedlyUI::SpreedlyTheme)? = nil, yearFormat: SpreedlyUI::YearFormat = .fourDigit, onValidationChange: ((Swift::Bool) -> Swift::Void)? = nil, onSubmit: (() -> Swift::Void)? = nil, submitLabel: SpreedlyUI::SpreedlySubmitLabel? = nil, shouldFocus: Swift::Bool = false, onFocus: (() -> Swift::Void)? = nil, onFocusChanged: ((Swift::Bool) -> Swift::Void)? = nil, onFieldStateChange: ((SpreedlyUI::HostedFieldState) -> Swift::Void)? = nil, onInputLength: ((Swift::Int) -> Swift::Void)? = nil, onChange: ((Swift::String) -> Swift::Void)? = nil, initialText: Swift::String? = nil, merchantErrorMessage: Swift::String? = nil, @SwiftUICore::ViewBuilder trailingIcon: @escaping (SpreedlyUI::CardType) -> Trailing) where Trailing : SwiftUICore::View
 }
 @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objc @_Concurrency::MainActor @preconcurrency public class SPLTextFieldViewController : UIKit::UIViewController {
   @objc @_Concurrency::MainActor @preconcurrency public var field: SpreedlyCore::FormFieldType
   @objc @_Concurrency::MainActor @preconcurrency public var fieldTitle: Swift::String?
   @objc @_Concurrency::MainActor @preconcurrency public var isRequired: Swift::Bool
   @objc @_Concurrency::MainActor @preconcurrency public var requiredMessage: Swift::String?
+  @objc @_Concurrency::MainActor @preconcurrency public var merchantErrorMessage: Swift::String? {
+    @objc get
+    @objc set
+  }
   @objc @_Concurrency::MainActor @preconcurrency public var yearFormat: SpreedlyUI::YearFormat
   @objc @_Concurrency::MainActor @preconcurrency public var placeholder: Swift::String?
   @objc @_Concurrency::MainActor @preconcurrency public var keyboardType: UIKit::UIKeyboardType
