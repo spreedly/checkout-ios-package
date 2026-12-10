@@ -4,21 +4,13 @@
 <dict>
 	<key>files</key>
 	<dict>
-		<key>LICENSE</key>
-		<data>
-		NDX2AVb1wpjZKZjeqbY8J3FQsew=
-		</data>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<data>
-		S2IGrBeunu26yk5C0F5HPEEW3Is=
-		</data>
 		<key>ios-arm64/SpreedlyCore.framework/Headers/SpreedlyCore-Swift.h</key>
 		<data>
-		0aUjikD2zTLx0hQ/jDtisxzUeEY=
+		5Zn88aP7l94RwjnliFonKHHHQb0=
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/Info.plist</key>
 		<data>
-		wQi0Nrxzt9irOIYJ+WgQThEv4Cs=
+		Xenjqt64KIPWIdq5jWyxXrxRPPU=
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -26,15 +18,15 @@
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		jCUtWC4RHojsNKAFX8WlHlmr0Uo=
+		pT6O97C7j31wLw6XEOXVf3AyuKA=
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		FRo3g7HrVmz/faN+E7EnYN8m0ZU=
+		xQh6YucEmMsLtIEb9KwutC/rjPw=
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		0e0E+LnsjY6lmKYKLM913o/uvNs=
+		CGWSOhgQrrhT2LK83lXNTI9q5/Y=
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/module.modulemap</key>
 		<data>
@@ -46,11 +38,11 @@
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/SpreedlyCore</key>
 		<data>
-		bYXw/CBPTZiAoOQy/+VH67TtoRo=
+		u3pfJCqypsdk7mUPn/ihkFd7kQY=
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		dW5CLrUMPRVUs2u1EQeWTLRtAAU=
+		dW2nbrs1CLdwYYqoDachSfpwiYk=
 		</data>
 		<key>ios-arm64/SpreedlyCore.framework/en.lproj/Localizable.strings</key>
 		<dict>
@@ -61,13 +53,29 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		DDoSTGmp/rA5lp3ETH6kE6kyNEg=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/DWARF/SpreedlyCore</key>
+		<data>
+		HA9vJsZmhN3wJgAfVhVYIQrGFqI=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyCore.yml</key>
+		<data>
+		pane69a6YA8ol0Ksx6tjy9P2sHY=
+		</data>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Swift/aarch64/Forter3DS.swiftinterface</key>
+		<data>
+		hGfdeAK9jt9PzWBF8O3B8K9G2UQ=
+		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Headers/SpreedlyCore-Swift.h</key>
 		<data>
-		yKckVp7iFVJYQIwXYf5o64QCcKQ=
+		WvyqUD4WqPZcrN/AmCWfZj/qKUY=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Info.plist</key>
 		<data>
-		zMvHLe5/oSCtB8GrKbvlYjgLagg=
+		YV3SSvDvb0Oq4x4WeWsULGwzPYc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -75,15 +83,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		k9nE/zMckMkZlkw7UIrzNh4or9U=
+		Y6YvhSM5xVulQJOs4O+yUfKpDJI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		VgaZBVPfxAusq6Pq6Ay0tySqV84=
+		C52IzT6ABKsRcdoPeVboe23GMc0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		M7eUAggi4GgDjItEBlwhR94cJWg=
+		5H0KNkHPNvB88Vvp6aXY0vLV2iI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -91,15 +99,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		kgh/hdPSrfhoQ2h8k5XZ+ZuRUVw=
+		H3IjEyaIuFNTqkz2VVqpQGRFUhM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		1t5X6L7XVkAZyNALFTIuow3u1hc=
+		x+s1g9BjbzxwfCnLXptmZXovAjM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		kSUjkshdalpSZpKkfXLbSaHApEc=
+		NYu9+3TZ8+eEmVIBrA+A9t/ySsI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/module.modulemap</key>
 		<data>
@@ -111,11 +119,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/SpreedlyCore</key>
 		<data>
-		gvmAcg5gKC0qy8L/TBSQUErm7VY=
+		ALSuzquVDDNS6zYS5B4POT9oJVc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/_CodeSignature/CodeResources</key>
 		<data>
-		tiKN/eVnER2jY4IZ4Xys78gFK4c=
+		exhECSX3eT40FV1TbSggwQoRsm4=
 		</data>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/en.lproj/Localizable.strings</key>
 		<dict>
@@ -126,35 +134,45 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Info.plist</key>
+		<data>
+		DDoSTGmp/rA5lp3ETH6kE6kyNEg=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/DWARF/SpreedlyCore</key>
+		<data>
+		JvCmei+iqEkpONbNypum/vkUqew=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyCore.yml</key>
+		<data>
+		S8EFk6mMgHe4TCgS/lwpDSAvxi8=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlyCore.yml</key>
+		<data>
+		RH6u7I9dAj465M+J6yXocp4GzLg=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Swift/aarch64/Forter3DS.swiftinterface</key>
+		<data>
+		shRyGmbBssjuvyqfZeBqs1YgTd8=
+		</data>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Swift/x86_64/Forter3DS.swiftinterface</key>
+		<data>
+		LVADfHx6yTWCMd3Iuy8UtFbMlPE=
+		</data>
 	</dict>
 	<key>files2</key>
 	<dict>
-		<key>LICENSE</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			2fOb5bs7rjpLv3OJGMGNZ2jbDwkbds/h+KCk+LWD540=
-			</data>
-		</dict>
-		<key>THIRD-PARTY-LICENSES.md</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			ngM8+VGyXY1gchHPIobQRlOjeHEZRGcxvkgBpvPRJ2I=
-			</data>
-		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/Headers/SpreedlyCore-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c29Bj0TxcqFDSxSKMYLYcZVTHjA+Jpj5c6Dv8TLEa+w=
+			5VMoo+cBLzM6Lp24A06VtjY2XCixa2Iyn4yvDtweW0s=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WFM21FB0GjhH5vwDYDAjFUgd2IKxxhmWyOSsUK4UECo=
+			2xp7y1RI2o/ulCvbGQ1bCCzQoLYXLeXBI6heUalH65c=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -168,21 +186,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3LIBq7G+uodvfrR6xM5yWX0dSm21uiuXfoF2QsmEMJU=
+			gr/9DXMa/sbvcyp2z2+t4A/SeKYjZVIlzlFFjw82HnQ=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vp+2r3sQhRK2kTqPp/yPjr9cIAuKUtxjwq5BO1Ed6QU=
+			9inQaxfszD+FFvx9KIM+pT9bGajAR/CDtfsevqKZ0pY=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WhugxZNY6uh3UJvh/eHDVEbWo0SoJpFhsJhGDPHwED8=
+			9mfSirzMEJ9Qbf63biUh3mOB19JnbpQ5RjKk9I/mqqA=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/Modules/module.modulemap</key>
@@ -203,14 +221,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bWb0C99pb2P1dKDRqkYCCrKAyf1cbYp1zDVyyZWWjms=
+			c6Gti2WB44CGKP3LWsfrePGdf0IXM3B04PZB6zSM408=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wHcq0487UA0tttdNkrS1Nw/MrLFTvPMlyxzN9ysDEL0=
+			km+vDDiOkGBH/oj5SIybURo1/iwOsETFt9E5ZMJsSe8=
 			</data>
 		</dict>
 		<key>ios-arm64/SpreedlyCore.framework/en.lproj/Localizable.strings</key>
@@ -222,18 +240,46 @@
 			<key>optional</key>
 			<true/>
 		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			FdCpn0oilXvBLLyM2uts8Q9DjemVsAGNl98VhxZ+zfs=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/DWARF/SpreedlyCore</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			iDD97Ub7XVM/0K2z17V90kzMaKyKyEfhKYGFYz5KN6o=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyCore.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			nK+9WnrD8ejusTxU4j0ZAt55KQ87e55r/KUx9NxFAzo=
+			</data>
+		</dict>
+		<key>ios-arm64/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Swift/aarch64/Forter3DS.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			vqWOXF7G+2sIcmZ2fvv9fyumNxetE3m/bTXgmbA80oE=
+			</data>
+		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Headers/SpreedlyCore-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qt3/8STVU53xVl5joJu3Yj9V1QZLHWH1NbOaEsdklTk=
+			zvJ75OKDYg+Fj4sRzrIfuqhoWYGWtHAIxLf2EyUTMag=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4rE+fZPVbm/j4f+31vPoth7B6H5D7XulhveThtAz+x4=
+			uZAeXfOoYQtD2DPmJf1mhIbMDrchxJfWZ5oYr77cYM4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -247,21 +293,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3eDlcMORCNY5fbDVeV1jI/QZ1WyJ5qkGzHG3p812Sk4=
+			qEja8ZvQlKIgj129ay7Vh3aksaXFNIibp7S5F+bKV30=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			upsZ4VpMHWkq5ByG4QpgcWsxRqp0TYx3MeUcxaLqqUw=
+			Dn4IcHLMyvr/2a5e9fZz5xUYrwOToRHqMpVhmpA8cgQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1f5YKL+7ivjXCmCwebJ9jWaDWXETngVgbZ3wGJaGe/c=
+			6GI/ed72H1bPA5L2T12/AhnfYy1cetDoawXw9NDg8F0=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -275,21 +321,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XuqgZRsXpFBxe/sZx4KyaDDwr1STSBWNto/dZUrrZUc=
+			xVd/uu70QXsGyaszWKDXM4pu4gFdFiOpubqNs51Hxek=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZzNvGDkA1M2gls5bKmduURdACxclA6jeXuRRl3iBPvM=
+			eV6hh4PnD4tIfeJxjTvS3X0RZY7xgd8decVQZ55Zq0k=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/SpreedlyCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QivEZnsU10jSgeR7DEy100m4iNimQ9WMGGbOhz1Y/d4=
+			/QAwm/9tDtFaBA3CbW+2TXKbXCz9PbjVktWWyjHqI5o=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/Modules/module.modulemap</key>
@@ -310,14 +356,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			y+M1mvymIbnE+zx7PsiB4cvoDrTPqrSMMxnrQAwv3fU=
+			w7QkTsZhdJfKCVfuPw8+t3icqzDkD9IMq/hZJAmy6WU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kXTnq9yJuVs/Wf8RM96eROQS0gbWLNPIzzhUEdgHKro=
+			1JM7GfbK1poM60I7er7KeMqQY8ZsbxafeqBwn5eurF8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/SpreedlyCore.framework/en.lproj/Localizable.strings</key>
@@ -328,6 +374,48 @@
 			</data>
 			<key>optional</key>
 			<true/>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			FdCpn0oilXvBLLyM2uts8Q9DjemVsAGNl98VhxZ+zfs=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/DWARF/SpreedlyCore</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			RpbutwMtX8y5Ih3ANXEkQY4p1j4HMQeMoLTbV6k6cSM=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Relocations/aarch64/SpreedlyCore.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			zEYpPRaKk7AscdIWJdMSa5+Mm2faVCHwqqpvhpuTqx0=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Relocations/x86_64/SpreedlyCore.yml</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			hUJHDKqS1ZAKdV1C0VTsLgzPMvow8+JKzLtFt1XMs+k=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Swift/aarch64/Forter3DS.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			2El84uFPLjY7Kyae0md2WUbHxxLiEBiPB4+Q0bgTA88=
+			</data>
+		</dict>
+		<key>ios-arm64_x86_64-simulator/dSYMs/SpreedlyCore.framework.dSYM/Contents/Resources/Swift/x86_64/Forter3DS.swiftinterface</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			0YuMxxOOLcearUq7xcjUAL5RNS10QUXTWe1ACbuXet0=
+			</data>
 		</dict>
 	</dict>
 	<key>rules</key>

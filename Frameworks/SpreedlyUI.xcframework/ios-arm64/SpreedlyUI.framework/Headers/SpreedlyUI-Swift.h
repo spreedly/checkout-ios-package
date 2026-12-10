@@ -650,6 +650,8 @@ SWIFT_CLASS("_TtC10SpreedlyUI26SPLTextFieldViewController")
 @property (nonatomic, copy) NSString * _Nullable fieldTitle;
 @property (nonatomic) BOOL isRequired;
 @property (nonatomic, copy) NSString * _Nullable requiredMessage;
+/// Sentence shown under the field when built-in validation fails. A valid field stays blank.
+@property (nonatomic, copy) NSString * _Nullable merchantErrorMessage;
 @property (nonatomic) enum YearFormat yearFormat;
 @property (nonatomic, copy) NSString * _Nullable placeholder;
 @property (nonatomic) UIKeyboardType keyboardType;
@@ -745,6 +747,15 @@ SWIFT_CLASS("_TtC10SpreedlyUI26ScreenPreventionSecureView")
 @property (nonatomic, readonly, strong) UIView * _Null_unspecified contentView;
 - (nonnull instancetype)initWithFrame:(CGRect)frame OBJC_DESIGNATED_INITIALIZER;
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)coder OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@interface Spreedly (SWIFT_EXTENSION(SpreedlyUI))
+/// Closes the keyboard for the hosted field that is editing, for example when the shopper taps
+/// outside your form. Hosted fields are native text fields, so a cross-platform framework’s own
+/// “dismiss keyboard” call (such as React Native’s <code>Keyboard.dismiss()</code>) can’t reach them.
+/// Works for hosted fields on your screen and inside the SDK’s sheets. Safe to call from any
+/// thread and when no field is editing.
+- (void)dismissKeyboard;
 @end
 
 @class SFSafariViewController;

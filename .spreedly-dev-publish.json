@@ -1,0 +1,10 @@
+{
+  "pkg_tag": "1.9.0-dev.20261210.1",
+  "pkg_branch": "sync/v1.9.0-dev.20261210.1",
+  "version": "1.9.0",
+  "sdk_sha": "a744739a25c12ccd3831afbb6eff2df46b12fcb6",
+  "build_run_url": "https://github.com/spreedly/checkout-ios-sdk/actions/runs/48542664087",
+  "source_branch": "HC-2141-Checkout-iOS-SDK-Hosted-field-keyboard-cant-be-closed-from-code-and-fields-always-clear-after-createCreditCard",
+  "prepared_at": "2026-12-10T13:32:59Z",
+  "status": "prepared_awaiting_publish"
+}
