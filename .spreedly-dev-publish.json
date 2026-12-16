@@ -1,0 +1,10 @@
+{
+  "pkg_tag": "1.9.0-dev.20261216.1",
+  "pkg_branch": "sync/v1.9.0-dev.20261216.1",
+  "version": "1.9.0",
+  "sdk_sha": "c7df0b8afa78df2230b449e64b9f0fe033cfe67c",
+  "build_run_url": "https://github.com/spreedly/checkout-ios-sdk/actions/runs/49792102468",
+  "source_branch": "HC-1948-iOS-Native-SpreedlyCashAppPay-Client-Universal-Link-Handling",
+  "prepared_at": "2026-12-16T13:35:52Z",
+  "status": "prepared_awaiting_publish"
+}

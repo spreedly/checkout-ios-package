@@ -6,7 +6,7 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		4UzThg7Ljlqaar4BspVZHPg/36A=
+		rG7h3ItOD1FYsoLhwcr0zwNrtPA=
 		</data>
 		<key>Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -24,10 +24,6 @@
 		<data>
 		BVl/8kJGCh41iG+DoFNvSaLWLAE=
 		</data>
-		<key>Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		WrTA+ar2C5PpE7n/NrKOwNS0Jgs=
-		</data>
 		<key>Modules/SpreedlySecurity.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
 		gcwBsH4BgyFY4sVtNt+/xOKS3vY=
@@ -43,10 +39,6 @@
 		<key>Modules/SpreedlySecurity.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
 		nIZmxDnohfIch8EOGGol8xDN8Ko=
-		</data>
-		<key>Modules/SpreedlySecurity.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		Zg7Rm8LHyp79iHIIH0t33rFEZWk=
 		</data>
 		<key>PrivacyInfo.xcprivacy</key>
 		<data>
@@ -83,13 +75,6 @@
 			N6X83yyUJfDkZvQlEOGjo2SgpRZdGXaxVSggYWFlszA=
 			</data>
 		</dict>
-		<key>Modules/SpreedlySecurity.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			Tp3MW4aEdO7BH9fiI1+9R3UgkgkL7gIGpTpogmh07wQ=
-			</data>
-		</dict>
 		<key>Modules/SpreedlySecurity.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
@@ -116,13 +101,6 @@
 			<key>hash2</key>
 			<data>
 			lZHlzT03G19yatKn7dALv091ms98/u1HtTu+JJjjkrY=
-			</data>
-		</dict>
-		<key>Modules/SpreedlySecurity.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			lHNlNQYUKamMvUiH+BYJgVr1wkjwajNnhvuKEBeu+gs=
 			</data>
 		</dict>
 		<key>PrivacyInfo.xcprivacy</key>
