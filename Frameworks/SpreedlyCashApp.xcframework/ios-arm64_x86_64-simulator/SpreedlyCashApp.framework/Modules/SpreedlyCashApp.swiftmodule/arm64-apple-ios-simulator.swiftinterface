@@ -1,0 +1,393 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name SpreedlyCashApp
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import Combine
+import Foundation
+import SpreedlyCore
+import SpreedlyUI
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @_hasMissingDesignatedInitializers @objcMembers @_Concurrency::MainActor @preconcurrency final public class SpreedlyCashAppPayButton : UIKit::UIView {
+  @objc @_Concurrency::MainActor @preconcurrency public static let minimumHeight: CoreFoundation::CGFloat
+  @objc @_Concurrency::MainActor @preconcurrency final public var config: SpreedlyCashApp::CashAppPayCheckoutConfig {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var onStateChange: ((SpreedlyCashApp::CashAppPayCheckoutState) -> Swift::Void)?
+  @objc @_Concurrency::MainActor @preconcurrency final public let style: SpreedlyCashApp::SpreedlyCashAppPayButtonStyle
+  @objc @_Concurrency::MainActor @preconcurrency convenience public init(config: SpreedlyCashApp::CashAppPayCheckoutConfig, style: SpreedlyCashApp::SpreedlyCashAppPayButtonStyle = .default)
+  @objc deinit
+  @_Concurrency::MainActor @preconcurrency @objc override final public func didMoveToWindow()
+  @_Concurrency::MainActor @preconcurrency @objc override final public var intrinsicContentSize: CoreFoundation::CGSize {
+    @objc get
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override final public func accessibilityActivate() -> Swift::Bool
+}
+@objc public enum SpreedlyCashAppPayButtonLabel : Swift::Int, Swift::CaseIterable {
+  case cashAppPay = 0
+  case cashApp = 1
+  case pay = 2
+  case buy = 3
+  case checkout = 4
+  case `continue` = 5
+  case cashOut = 6
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyCashApp::SpreedlyCashAppPayButtonLabel]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyCashApp::SpreedlyCashAppPayButtonLabel] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum SpreedlyCashAppPayButtonVariant : Swift::Int, Swift::CaseIterable {
+  case automatic = 0
+  case black = 1
+  case white = 2
+  case green = 3
+  case monochromeAutomatic = 4
+  case monochromeBlack = 5
+  case monochromeWhite = 6
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyCashApp::SpreedlyCashAppPayButtonVariant]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyCashApp::SpreedlyCashAppPayButtonVariant] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @objcMembers final public class SpreedlyCashAppPayButtonStyle : ObjectiveC::NSObject {
+  @objc final public let label: SpreedlyCashApp::SpreedlyCashAppPayButtonLabel
+  @objc final public let variant: SpreedlyCashApp::SpreedlyCashAppPayButtonVariant
+  @objc public static let `default`: SpreedlyCashApp::SpreedlyCashAppPayButtonStyle
+  @objc public init(label: SpreedlyCashApp::SpreedlyCashAppPayButtonLabel = .cashAppPay, variant: SpreedlyCashApp::SpreedlyCashAppPayButtonVariant = .automatic)
+  @objc override final public func isEqual(_ object: Any?) -> Swift::Bool
+  @objc override final public var hash: Swift::Int {
+    @objc get
+  }
+  @objc deinit
+}
+@_Concurrency::MainActor @preconcurrency public struct SpreedlyCashAppPayButtonView : SwiftUI::UIViewRepresentable {
+  @_Concurrency::MainActor @preconcurrency public init(config: SpreedlyCashApp::CashAppPayCheckoutConfig, style: SpreedlyCashApp::SpreedlyCashAppPayButtonStyle = .default, onStateChange: @escaping (SpreedlyCashApp::CashAppPayCheckoutState) -> Swift::Void = { _ in })
+  @_Concurrency::MainActor @preconcurrency public func makeUIView(context: SpreedlyCashApp::SpreedlyCashAppPayButtonView.SwiftUI::Context) -> SpreedlyCashApp::SpreedlyCashAppPayButton
+  @_Concurrency::MainActor @preconcurrency public func updateUIView(_ button: SpreedlyCashApp::SpreedlyCashAppPayButton, context: SpreedlyCashApp::SpreedlyCashAppPayButtonView.SwiftUI::Context)
+  public typealias Body = Swift::Never
+  public typealias Coordinator = Swift::Void
+  public typealias UIViewType = SpreedlyCashApp::SpreedlyCashAppPayButton
+}
+@objc public enum SpreedlyCashAppPayCashtagSize : Swift::Int, Swift::CaseIterable {
+  case small = 0
+  case large = 1
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyCashApp::SpreedlyCashAppPayCashtagSize]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyCashApp::SpreedlyCashAppPayCashtagSize] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objcMembers @_Concurrency::MainActor @preconcurrency final public class SpreedlyCashAppPayCashtag : UIKit::UIView {
+  @objc @_Concurrency::MainActor @preconcurrency final public var cashtag: Swift::String? {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var size: SpreedlyCashApp::SpreedlyCashAppPayCashtagSize {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var usePolychromeLogo: Swift::Bool {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var cashtagTextSize: CoreFoundation::CGFloat {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var cashtagTextColor: UIKit::UIColor? {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency convenience public init(cashtag: Swift::String? = nil, size: SpreedlyCashApp::SpreedlyCashAppPayCashtagSize = .large, usePolychromeLogo: Swift::Bool = false)
+  @_Concurrency::MainActor @preconcurrency @objc override convenience dynamic public init(frame: CoreFoundation::CGRect)
+  @objc @_Concurrency::MainActor @preconcurrency final public var isShowingCashtag: Swift::Bool {
+    @objc get
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override final public var intrinsicContentSize: CoreFoundation::CGSize {
+    @objc get
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override final public func sizeThatFits(_ size: CoreFoundation::CGSize) -> CoreFoundation::CGSize
+  @objc deinit
+}
+@_Concurrency::MainActor @preconcurrency public struct SpreedlyCashAppPayCashtagView : SwiftUI::UIViewRepresentable {
+  @_Concurrency::MainActor @preconcurrency public init(cashtag: Swift::String?, size: SpreedlyCashApp::SpreedlyCashAppPayCashtagSize = .large, usePolychromeLogo: Swift::Bool = false, cashtagTextSize: CoreFoundation::CGFloat = 0, cashtagTextColor: UIKit::UIColor? = nil)
+  @_Concurrency::MainActor @preconcurrency public func makeUIView(context: SpreedlyCashApp::SpreedlyCashAppPayCashtagView.SwiftUI::Context) -> SpreedlyCashApp::SpreedlyCashAppPayCashtag
+  @_Concurrency::MainActor @preconcurrency public func updateUIView(_ view: SpreedlyCashApp::SpreedlyCashAppPayCashtag, context: SpreedlyCashApp::SpreedlyCashAppPayCashtagView.SwiftUI::Context)
+  @_Concurrency::MainActor @preconcurrency public func sizeThatFits(_ proposal: SwiftUICore::ProposedViewSize, uiView: SpreedlyCashApp::SpreedlyCashAppPayCashtag, context: SpreedlyCashApp::SpreedlyCashAppPayCashtagView.SwiftUI::Context) -> CoreFoundation::CGSize?
+  public typealias Body = Swift::Never
+  public typealias Coordinator = Swift::Void
+  public typealias UIViewType = SpreedlyCashApp::SpreedlyCashAppPayCashtag
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class SpreedlyCashAppPayWallet : ObjectiveC::NSObject, SpreedlyUI::WalletButtonProvider {
+  @objc public static let walletTypeIdentifier: Swift::String
+  @objc final public let config: SpreedlyCashApp::CashAppPayCheckoutConfig
+  @objc final public let style: SpreedlyCashApp::SpreedlyCashAppPayButtonStyle
+  @objc convenience public init(config: SpreedlyCashApp::CashAppPayCheckoutConfig)
+  @objc convenience public init(config: SpreedlyCashApp::CashAppPayCheckoutConfig, style: SpreedlyCashApp::SpreedlyCashAppPayButtonStyle)
+  @objc final public var walletType: Swift::String {
+    @objc get
+  }
+  @objc final public var isWalletAvailable: Swift::Bool {
+    @objc get
+  }
+  @objc final public func makeButtonView() -> UIKit::UIView
+  @objc final public func preload()
+  @objc deinit
+}
+@objc public enum CashAppPayEnvironment : Swift::Int, Swift::CaseIterable {
+  case sandbox = 0
+  case production = 1
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyCashApp::CashAppPayEnvironment]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyCashApp::CashAppPayEnvironment] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum CashAppPayCurrency : Swift::Int, Swift::CaseIterable {
+  case usd = 0
+  public var code: Swift::String {
+    get
+  }
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyCashApp::CashAppPayCurrency]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyCashApp::CashAppPayCurrency] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @objcMembers final public class CashAppPayCheckoutConfig : ObjectiveC::NSObject {
+  @objc final public let clientId: Swift::String
+  @objc final public let scopeId: Swift::String
+  @objc final public let amountCents: Swift::Int
+  @objc final public let redirectURL: Foundation::URL
+  @objc final public let currency: SpreedlyCashApp::CashAppPayCurrency
+  @objc final public let environment: SpreedlyCashApp::CashAppPayEnvironment
+  @objc final public let referenceId: Swift::String?
+  @objc public static let referenceIdMaxLength: Swift::Int
+  @objc public init(clientId: Swift::String, scopeId: Swift::String, amountCents: Swift::Int, redirectURL: Foundation::URL, currency: SpreedlyCashApp::CashAppPayCurrency = .usd, environment: SpreedlyCashApp::CashAppPayEnvironment = .sandbox, referenceId: Swift::String? = nil)
+  @objc override final public var description: Swift::String {
+    @objc get
+  }
+  @objc override final public var debugDescription: Swift::String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc public enum CashAppPayCheckoutState : Swift::Int, Swift::CaseIterable {
+  case idle = 0
+  case preparing = 1
+  case ready = 2
+  case authorizing = 3
+  case finished = 4
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyCashApp::CashAppPayCheckoutState]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyCashApp::CashAppPayCheckoutState] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum CashAppPayErrorCode : Swift::Int, Swift::CaseIterable {
+  case notInitialized = 0
+  case invalidConfig = 1
+  case invalidAmount = 2
+  case checkoutInProgress = 3
+  case notReady = 4
+  case cashAppUnavailable = 5
+  case networkError = 6
+  case integrationError = 7
+  case checkoutIncomplete = 8
+  case notApproved = 9
+  case grantExpired = 10
+  case invalidPaymentMethod = 11
+  case tokenizationInProgress = 12
+  case tokenizationFailed = 13
+  case anotherPaymentInProgress = 14
+  public var name: Swift::String {
+    get
+  }
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyCashApp::CashAppPayErrorCode]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyCashApp::CashAppPayErrorCode] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class CashAppPayError : Foundation::NSError {
+  @objc public static let errorDomain: Swift::String
+  @objc final public var errorCode: SpreedlyCashApp::CashAppPayErrorCode {
+    @objc get
+  }
+  @objc deinit
+}
+extension SpreedlyCore::PaymentResult {
+  public var cashAppPayErrorCode: SpreedlyCashApp::CashAppPayErrorCode? {
+    get
+  }
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class CashAppPayPaymentDetails : ObjectiveC::NSObject, SpreedlyCore::SpreedlyProviderPaymentDetails {
+  @objc public static let paymentMethodType: Swift::String
+  @objc final public let grantId: Swift::String
+  @objc final public let grantExpiresAt: Foundation::Date?
+  @objc final public let referenceId: Swift::String?
+  @nonobjc final public let amountCents: Swift::Int?
+  @objc(amountCents) final public var amountCentsNumber: Foundation::NSNumber? {
+    @objc get
+  }
+  @objc final public let cashtag: Swift::String?
+  @objc final public let customerId: Swift::String?
+  @objc override final public var description: Swift::String {
+    @objc get
+  }
+  @objc override final public var debugDescription: Swift::String {
+    @objc get
+  }
+  @objc override final public func isEqual(_ object: Any?) -> Swift::Bool
+  @objc override final public var hash: Swift::Int {
+    @objc get
+  }
+  @objc deinit
+}
+extension SpreedlyCore::PaymentResult {
+  @objc dynamic public var cashAppPayDetails: SpreedlyCashApp::CashAppPayPaymentDetails? {
+    @objc get
+  }
+}
+@objc @objcMembers final public class CashAppPayPaymentMethodFields : ObjectiveC::NSObject {
+  @objc public static let defaultCountry: Swift::String
+  @objc final public let email: Swift::String
+  @objc final public var country: Swift::String
+  @objc final public var firstName: Swift::String?
+  @objc final public var lastName: Swift::String?
+  @objc final public var fullName: Swift::String?
+  @objc final public var company: Swift::String?
+  @objc final public var address1: Swift::String?
+  @objc final public var address2: Swift::String?
+  @objc final public var city: Swift::String?
+  @objc final public var state: Swift::String?
+  @objc final public var zip: Swift::String?
+  @objc final public var phoneNumber: Swift::String?
+  @objc final public var shippingAddress1: Swift::String?
+  @objc final public var shippingAddress2: Swift::String?
+  @objc final public var shippingCity: Swift::String?
+  @objc final public var shippingState: Swift::String?
+  @objc final public var shippingZip: Swift::String?
+  @objc final public var shippingCountry: Swift::String?
+  @objc final public var shippingPhoneNumber: Swift::String?
+  @objc final public var metadata: [Swift::String : Any]
+  @objc public init(email: Swift::String)
+  @objc override final public var description: Swift::String {
+    @objc get
+  }
+  @objc override final public var debugDescription: Swift::String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class CashAppPayStateObservation : ObjectiveC::NSObject {
+  @objc final public var isValid: Swift::Bool {
+    @objc get
+  }
+  @objc final public func invalidate()
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class CashAppPayTokenizeResult : ObjectiveC::NSObject {
+  @objc final public let isSuccess: Swift::Bool
+  @objc final public let paymentMethodToken: Swift::String?
+  @objc final public let grantId: Swift::String?
+  @nonobjc final public let paymentMethodResponse: SpreedlyCore::PaymentMethodResponse?
+  @objc final public let error: SpreedlyCashApp::CashAppPayError?
+  @objc final public let statusCode: Foundation::NSNumber?
+  @objc final public let validationErrors: [SpreedlyCore::PaymentValidationError]
+  @nonobjc final public var errorCode: SpreedlyCashApp::CashAppPayErrorCode? {
+    get
+  }
+  @objc override final public var description: Swift::String {
+    @objc get
+  }
+  @objc override final public var debugDescription: Swift::String {
+    @objc get
+  }
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objcMembers final public class SpreedlyCashAppPayCheckout : ObjectiveC::NSObject {
+  @objc public static var isAvailable: Swift::Bool {
+    @objc get
+  }
+  @objc public static var currentState: SpreedlyCashApp::CashAppPayCheckoutState {
+    @objc get
+  }
+  @nonobjc public static var statePublisher: Combine::AnyPublisher<SpreedlyCashApp::CashAppPayCheckoutState, Swift::Never> {
+    get
+  }
+  @objc(addStateObserver:) public static func addStateObserver(_ observer: @escaping (SpreedlyCashApp::CashAppPayCheckoutState) -> Swift::Void) -> SpreedlyCashApp::CashAppPayStateObservation
+  @objc public static var isActive: Swift::Bool {
+    @objc get
+  }
+  @objc public static func approvedDetails() -> SpreedlyCashApp::CashAppPayPaymentDetails?
+  @discardableResult
+  @objc(updateWithConfig:) public static func update(config: SpreedlyCashApp::CashAppPayCheckoutConfig) -> Swift::Bool
+  @discardableResult
+  @objc(restartWithConfig:) public static func restart(config: SpreedlyCashApp::CashAppPayCheckoutConfig) -> Swift::Bool
+  @objc public static func authorize()
+  @discardableResult
+  @objc(handleReturnURL:) public static func handleReturnURL(_ url: Foundation::URL) -> Swift::Bool
+  @objc public static func cancel()
+  @nonobjc public static func tokenize(details: SpreedlyCashApp::CashAppPayPaymentDetails, fields: SpreedlyCashApp::CashAppPayPaymentMethodFields) async -> SpreedlyCashApp::CashAppPayTokenizeResult
+  @objc(tokenizeWithDetails:fields:completion:) public static func tokenize(details: SpreedlyCashApp::CashAppPayPaymentDetails, fields: SpreedlyCashApp::CashAppPayPaymentMethodFields, completion: @escaping (SpreedlyCashApp::CashAppPayTokenizeResult) -> Swift::Void)
+  @objc deinit
+}
+extension SpreedlyCashApp::SpreedlyCashAppPayButtonLabel : Swift::Equatable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayButtonLabel : Swift::Hashable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayButtonLabel : Swift::RawRepresentable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayButtonVariant : Swift::Equatable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayButtonVariant : Swift::Hashable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayButtonVariant : Swift::RawRepresentable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayButtonView : Swift::Sendable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayCashtagSize : Swift::Equatable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayCashtagSize : Swift::Hashable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayCashtagSize : Swift::RawRepresentable {}
+extension SpreedlyCashApp::SpreedlyCashAppPayCashtagView : Swift::Sendable {}
+extension SpreedlyCashApp::CashAppPayEnvironment : Swift::Equatable {}
+extension SpreedlyCashApp::CashAppPayEnvironment : Swift::Hashable {}
+extension SpreedlyCashApp::CashAppPayEnvironment : Swift::RawRepresentable {}
+extension SpreedlyCashApp::CashAppPayCurrency : Swift::Equatable {}
+extension SpreedlyCashApp::CashAppPayCurrency : Swift::Hashable {}
+extension SpreedlyCashApp::CashAppPayCurrency : Swift::RawRepresentable {}
+extension SpreedlyCashApp::CashAppPayCheckoutState : Swift::Equatable {}
+extension SpreedlyCashApp::CashAppPayCheckoutState : Swift::Hashable {}
+extension SpreedlyCashApp::CashAppPayCheckoutState : Swift::RawRepresentable {}
+extension SpreedlyCashApp::CashAppPayErrorCode : Swift::Equatable {}
+extension SpreedlyCashApp::CashAppPayErrorCode : Swift::Hashable {}
+extension SpreedlyCashApp::CashAppPayErrorCode : Swift::RawRepresentable {}

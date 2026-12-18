@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		1ASdctW63irbOQ+4dAtqvaNavV0=
+		A2UwYqCR8Y4zeq0j+csYh2hTcIk=
 		</data>
 		<key>Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -27,10 +27,6 @@
 		<key>Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
 		vPFwUktYMnCtVGqDevGcA58ne7E=
-		</data>
-		<key>Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<data>
-		nDIkPCGfJzLqWnS1sitbpGhaBbA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -85,13 +81,6 @@
 			<key>hash2</key>
 			<data>
 			HW4HGqJcdS0CsRmdla4c/w9wG5Vys6V/r8WMHMnuur4=
-			</data>
-		</dict>
-		<key>Modules/SpreedlyBraintree.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			oAhi8Ad/z7+Q32uwl5hW6z+o0Ft2/6vxGHypaGIZ0vc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
