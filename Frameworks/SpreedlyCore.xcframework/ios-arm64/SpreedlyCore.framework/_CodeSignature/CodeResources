@@ -6,11 +6,11 @@
 	<dict>
 		<key>Headers/SpreedlyCore-Swift.h</key>
 		<data>
-		0aUjikD2zTLx0hQ/jDtisxzUeEY=
+		1EN67kMbJMjElmLKgfwL7LaBvs8=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		wQi0Nrxzt9irOIYJ+WgQThEv4Cs=
+		yku84B35ex3JAHVyCsen5RtDgYQ=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -18,19 +18,15 @@
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		jCUtWC4RHojsNKAFX8WlHlmr0Uo=
+		kiegfSMcJWn2hbK4608y5ENLTr8=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		FRo3g7HrVmz/faN+E7EnYN8m0ZU=
+		W/mCQdoBViMUCNrmiTYkma4VXPQ=
 		</data>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		0e0E+LnsjY6lmKYKLM913o/uvNs=
-		</data>
-		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<data>
-		wf0JMPN2TN+Iqh8kR1RRjZioI74=
+		QsNZitbLPCNR1GkP+gIskuFSDgw=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -56,7 +52,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c29Bj0TxcqFDSxSKMYLYcZVTHjA+Jpj5c6Dv8TLEa+w=
+			6tvCMeayzvAmNsMqm+MewFwWWMkcr7VU6W/B8m3NMPA=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.abi.json</key>
@@ -70,28 +66,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3LIBq7G+uodvfrR6xM5yWX0dSm21uiuXfoF2QsmEMJU=
+			ZE00o74xijR6ubPWM4XM3cl6pfSxEbK0z4/cSjD7pvQ=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vp+2r3sQhRK2kTqPp/yPjr9cIAuKUtxjwq5BO1Ed6QU=
+			Ltwt/y95hKhhxVqORROI36vDtVnApHISB9GcDhgllgw=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WhugxZNY6uh3UJvh/eHDVEbWo0SoJpFhsJhGDPHwED8=
-			</data>
-		</dict>
-		<key>Modules/SpreedlyCore.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			0hEwXMrm8zWLgJQlUuati5ivvQRpcuNLvhuJWHWYBDI=
+			hGwrwTE8kVORIxbz8wigEQVNjsrRczctWtui3QjzOiY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

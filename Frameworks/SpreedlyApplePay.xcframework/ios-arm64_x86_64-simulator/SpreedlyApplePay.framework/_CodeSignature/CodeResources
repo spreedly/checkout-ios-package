@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		lrx/834unx2z6Q5xwyDlQQ+TeJc=
+		/Pdkau7OzlNGeTQo/mr+GmHykxk=
 		</data>
 		<key>Modules/SpreedlyApplePay.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -28,10 +28,6 @@
 		<data>
 		5K1Z0Lb6CXffYktXwOMaw60huVY=
 		</data>
-		<key>Modules/SpreedlyApplePay.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		hAsyTEYSXAFYQHZxrTKgHENN664=
-		</data>
 		<key>Modules/SpreedlyApplePay.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
 		gcwBsH4BgyFY4sVtNt+/xOKS3vY=
@@ -47,10 +43,6 @@
 		<key>Modules/SpreedlyApplePay.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
 		Gmcd2mvrrzT/VrsVW7D6LD3svQQ=
-		</data>
-		<key>Modules/SpreedlyApplePay.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		r2Jr0uUGgOntsCPVK+Jmc5zpd9Y=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -98,13 +90,6 @@
 			52+f9vPV6onhkO5wUg1q7bN/f1hyLLoE3UHKEmvdsUg=
 			</data>
 		</dict>
-		<key>Modules/SpreedlyApplePay.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			lXdF0P3gsoh8Wjv6DgiBvB4PmDhPoxNvayptCXsCakw=
-			</data>
-		</dict>
 		<key>Modules/SpreedlyApplePay.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
@@ -131,13 +116,6 @@
 			<key>hash2</key>
 			<data>
 			jJ2/mzhK0vhH8oRdlZ8NTJjEwcyqp1j0rlo0xN2QvQM=
-			</data>
-		</dict>
-		<key>Modules/SpreedlyApplePay.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			/IqzZ+od/HJkNc6ngMzcFhlREPl9VQ3Iq143pxa2MFw=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

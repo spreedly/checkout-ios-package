@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		8vI2OoDqHYAPMLG7v2jplxgveJc=
+		suxM+IDKvo6rdoBIG6mrfI7DBP4=
 		</data>
 		<key>Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -27,10 +27,6 @@
 		<key>Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
 		n4iSuBsSjn/VJ0qu33ltbr4FnsA=
-		</data>
-		<key>Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<data>
-		966n23qM3HT3uFC/QqiCH7A30To=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -93,13 +89,6 @@
 			<key>hash2</key>
 			<data>
 			Q6S4Zs0ZR3jnsaNOwxUb2qxqfWScg3G24SQSQvT2GVk=
-			</data>
-		</dict>
-		<key>Modules/SpreedlyClickToPay.swiftmodule/arm64-apple-ios.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			MCLM2uX4W+JRW8Aruz4nb9YP3EzuTWeWSVkN9ajXbdE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

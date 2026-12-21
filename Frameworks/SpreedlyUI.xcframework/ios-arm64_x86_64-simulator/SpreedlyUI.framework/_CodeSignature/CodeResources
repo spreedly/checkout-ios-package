@@ -6,11 +6,11 @@
 	<dict>
 		<key>Headers/SpreedlyUI-Swift.h</key>
 		<data>
-		D9LnyEORKf0uGRmdLulmB3FkIJE=
+		Tz6vBr2LNvHbrhg+fS+Ln9uzOp8=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		Ac9kmpLpIdrRq7ZGmKIn8w1N6Ug=
+		2QKYVy3oV+Hmo4nF34XxRvuBNqg=
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -18,19 +18,15 @@
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		8efiXsak3gGQBbkbocZ5kKcdlPg=
+		xC5Qcv0xu/Wo/4W45Z8iORPbU0c=
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		T1LQb8M9/Zr2pAPgbIWcjQwXLFU=
+		fqjGctRHPz8dsEeB+6prH+XyFt0=
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		HkvrepahzVANH/2OkqyZo8d3W9w=
-		</data>
-		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		nP4/azbXjl17aqNrut0QimcRtcM=
+		PWerCFksvbtHk3lkeK/nMVAwb1w=
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -38,19 +34,15 @@
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Ui7xH5IMueI1xTpMSd/ZSDrkWD0=
+		hDe5iNJaIvzX23JpFcJZZchuzNI=
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		QVSOI2vAH9t29OLNVFiNm9/eMf0=
+		51ScaIF9oek+5Xz6CE2ItsQsK+4=
 		</data>
 		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		F/ouuJV49jH9lXA0h02zqQynC0A=
-		</data>
-		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<data>
-		DDB2UVs4NrHeMhbmmQ7PNYWb69Q=
+		sRk+5kvxLj7bOhyq7hnK7566pBU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -76,7 +68,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			89C1+D5arLgCJ7IHhMQgME60xTzvo2KYMA+CKjx105Q=
+			lIQ0owsGJJjZ3LwEZEalD3IVLILqqvtoerFUfprZNlA=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
@@ -90,28 +82,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			cMl1mLYoK1cnIycV8Xp3QeogexaOSe0oQmd89AoQ7GA=
+			V83/HxIijrcAzIBT4rpOWcp2qG9p7wgfH6VN31/uDUQ=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EUBupTsGUAHWbjb0mojbbdv6RS0lxDRTiUOOO66Xlow=
+			SFISyDXP6EzKwmRiWTPTfCseV8J3TH0il0EX+kJkgd8=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PPnpr3zgT2m4hDail/++7CUdzcnHduXqQ0RMaA4Pggs=
-			</data>
-		</dict>
-		<key>Modules/SpreedlyUI.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			cHx397cCn9R7f/SbYwcEIJJcTp902BFmqCQLxDSYdRw=
+			5OYFqE5Gtftrdb8T+Rv3dWa4j/+t/kVzamVMy4V6yJo=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -125,28 +110,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qxvQZ/6UyAkrE2ocXCPXJlU4pUEvmSZi2uD94zlEtIQ=
+			Jo7ZBwizLJ0OWBZzuNNXKfNTHh3nHx5jt4czeWGANJY=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			CBe7sQqCvdC6Xprx3XTLifT+Gq3ZGO7FRoxySEW/MiU=
+			OrN3Y6B0hpt8bM7h0JOUd/E3qr+zXc6LE/7+ACZY4So=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NkJhf9ZziICv6teGa9PaihGCULXMCVmmiMnRjtvBQu4=
-			</data>
-		</dict>
-		<key>Modules/SpreedlyUI.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			jeHVqmrpwRV7sc34xjXtVNmt0KWzSGpQQdxYI8xNCnU=
+			5W20UwKQb55KHwc83u85sKGGCiYJEkEp4NuPfvvimys=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
