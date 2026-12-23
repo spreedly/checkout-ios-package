@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		kJgpLcHxPXH7pshhsG3y7ZuB+lg=
+		C/BDGp2YtUUU1GHjwOy+pilL6Vs=
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		99hbSdD4je36ih8AgqrGGu+LuRM=
+		M96BHPe3sLN6YtK0NdTjHYvkn8I=
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		lKSCUXDQbMZkRzZ95R7E/XXnBQc=
+		Fw9iCogNuS/f2HEwMHU4Zm79SWk=
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		RqaWGA4gS0nY78qAXCtKP7Tuwwo=
+		a5nfOOsaeffui/QTUGg2RjBmnnw=
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
@@ -50,7 +50,7 @@
 		</data>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		mo0RkjDKCOkruCI3c8NuWAFggiU=
+		KlWDEBunLVsHFl+APsieIk6D50E=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -90,7 +90,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			It8eRyCUZEGY+eo70bP5JWFu/yEP4Jh3gMXszfVXpmU=
+			StmnJ3I7cwDNQe1E9R9tuY/hM5qjyMKbq1TrlE6WKyo=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
@@ -111,7 +111,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+8GHGTkMRyOSoRcPAeIbR1Qmnpe92Cp8ui3t+poh4D0=
+			zvvlwfAPl6GxxFSzd7tzyMU+w8nge/t4lJ5vITtYM3Y=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
@@ -125,7 +125,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			9NSzgKfPHMOfyIpj5kkav3uZOxycsZltZ2HOs9ut8u0=
+			dJycm2xmD62sOkz8iTJBA2HGsxsmBnF4NFTBvNr0Wh4=
 			</data>
 		</dict>
 		<key>Modules/SpreedlyStripeAPM.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
@@ -146,7 +146,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			K08hAjeg+EeE+NU6MwF77jWrP5XaWVwZt8GXSUv+CQU=
+			nFRMmVLROKoOb81V54cyMV7mqWWHDs9JCwNCBr+jtso=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

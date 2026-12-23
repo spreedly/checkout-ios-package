@@ -1025,6 +1025,19 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nu
 /// representation fails tokenization with an error naming the key path.
 ///
 - (PaymentProcessingResult * _Nonnull)createCreditCardObjCWithAdditionalFields:(NSDictionary<NSString *, NSString *> * _Nonnull)additionalFields metadata:(NSDictionary<NSString *, NSString *> * _Nullable)metadata eligibleForCardUpdater:(NSNumber * _Nullable)eligibleForCardUpdater mandate:(NSDictionary<NSString *, id> * _Nullable)mandate SWIFT_WARN_UNUSED_RESULT;
+/// Objective-C overload that also controls whether the form is cleared after a successful
+/// tokenization. See <code>createCreditCard(additionalFields:metadata:shouldRetain:eligibleForCardUpdater:mandate:resetFormOnSuccess:)</code>.
+/// \param additionalFields Additional field strings keyed by field name.
+///
+/// \param metadata Optional metadata for the transaction.
+///
+/// \param eligibleForCardUpdater <code>NSNumber</code> wrapping <code>YES</code> / <code>NO</code>; <code>nil</code> means unset.
+///
+/// \param mandate Optional opaque mandate; omitted when nil or empty.
+///
+/// \param resetFormOnSuccess <code>NO</code> keeps the fields after success and clears only the security code.
+///
+- (PaymentProcessingResult * _Nonnull)createCreditCardObjCWithAdditionalFields:(NSDictionary<NSString *, NSString *> * _Nonnull)additionalFields metadata:(NSDictionary<NSString *, NSString *> * _Nullable)metadata eligibleForCardUpdater:(NSNumber * _Nullable)eligibleForCardUpdater mandate:(NSDictionary<NSString *, id> * _Nullable)mandate resetFormOnSuccess:(BOOL)resetFormOnSuccess SWIFT_WARN_UNUSED_RESULT;
 /// Telemetry module string for the bank-account drop-in. Emitted as <code>module</code> on
 /// <code>payment_sheet_presented</code>, <code>payment_sheet_dismissed</code>, and <code>validation_failed</code>
 /// so cross-platform dashboards can group ACH events under a single tag.
@@ -1440,6 +1453,15 @@ SWIFT_CLASS("_TtC12SpreedlyCore27SpreedlyTelemetryObjCBridge")
 + (void)threedsFlowRoutedWithThreedsType:(NSString * _Nonnull)threedsType gatewayType:(NSString * _Nullable)gatewayType hasManagedOrderToken:(BOOL)hasManagedOrderToken;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome gatewayType:(NSString * _Nullable)gatewayType errorCode:(NSString * _Nullable)errorCode;
++ (void)pazeSetupCompletedWithSuccess:(BOOL)success;
++ (void)pazeCheckoutReview;
++ (void)pazeCheckoutCompletedWithSuccess:(BOOL)success durationMs:(int64_t)durationMs;
++ (void)pazeErrorWithErrorCode:(NSString * _Nonnull)errorCode;
++ (void)pazeBackendCallWithStep:(NSString * _Nonnull)step durationMs:(int64_t)durationMs;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
 + (void)apmCheckoutCompletedWithProvider:(NSString * _Nonnull)provider paymentType:(NSString * _Nonnull)paymentType success:(BOOL)success durationMs:(int64_t)durationMs;
 + (void)offsitePaymentCompletedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType success:(BOOL)success durationMs:(int64_t)durationMs;
 + (void)securityCheckCompletedWithIsCompromised:(BOOL)isCompromised signals:(NSString * _Nonnull)signals durationMs:(int64_t)durationMs;
@@ -1465,6 +1487,8 @@ SWIFT_CLASS("_TtC12SpreedlyCore17SpreedlyUIManager")
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) SpreedlyUIManager * _Nonnull shared;)
 + (SpreedlyUIManager * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, readonly) BOOL resetFields;
+/// Fires once when only the security code field should clear, after a success that keeps the form.
+@property (nonatomic, readonly) BOOL resetSecurityCodeField;
 @property (nonatomic, readonly) BOOL forceFieldErrorDisplay;
 @property (nonatomic, readonly) BOOL spreedlyParamsUpdated;
 /// Number of fields currently showing a custom-validator message.

@@ -1102,6 +1102,9 @@ extension SpreedlyCore::SPLEndpoints {
   public static var spreedlyBaseURL: Swift::String {
     get
   }
+  public static var spreedlyPaymentMethodsPath: Swift::String {
+    get
+  }
   public static var spreedlyTransactionPrefix: Swift::String {
     get
   }
@@ -1109,6 +1112,15 @@ extension SpreedlyCore::SPLEndpoints {
     get
   }
   public static func stripeRedirectURL(transactionToken: Swift::String) -> Swift::String
+  public static var pazeCheckoutHostSandboxPublic: Swift::String {
+    get
+  }
+  public static var pazeCheckoutHostUATPublic: Swift::String {
+    get
+  }
+  public static var pazeCheckoutHostProductionPublic: Swift::String {
+    get
+  }
 }
 @objc public enum CardNumberFormat : Swift::Int, Swift::CaseIterable, Swift::Sendable {
   case pretty = 0
@@ -1199,6 +1211,13 @@ public enum TelemetryEvents {
   public static func threedsStarted(flowType: Swift::String, gatewayType: Swift::String? = nil)
   public static func threedsFlowRouted(threedsType: Swift::String, gatewayType: Swift::String? = nil, hasManagedOrderToken: Swift::Bool)
   public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String, gatewayType: Swift::String? = nil, errorCode: Swift::String? = nil)
+  public static func pazeSetupCompleted(success: Swift::Bool, module: Swift::String = "paze")
+  public static func pazeButtonImpression(surface: Swift::String, module: Swift::String = "paze")
+  public static func pazeCheckoutPresented(surface: Swift::String, module: Swift::String = "paze")
+  public static func pazeCheckoutReview(durationMs: Swift::Int64 = -1, step: Swift::String = "review", module: Swift::String = "paze")
+  public static func pazeBackendCall(step: Swift::String, durationMs: Swift::Int64, module: Swift::String = "paze")
+  public static func pazeCheckoutCompleted(success: Swift::Bool, durationMs: Swift::Int64, module: Swift::String = "paze")
+  public static func pazeError(errorCode: Swift::String, step: Swift::String? = nil, failureSource: Swift::String? = nil, durationMs: Swift::Int64? = nil, errorType: Swift::String? = nil, module: Swift::String = "paze")
   public static func apmCheckoutCompleted(provider: Swift::String, paymentType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
   public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
   public static func securityCheckCompleted(isCompromised: Swift::Bool, signals: Swift::String, durationMs: Swift::Int64)
@@ -1235,6 +1254,15 @@ public enum TelemetryEvents {
   @objc public static func threedsFlowRouted(threedsType: Swift::String, gatewayType: Swift::String?, hasManagedOrderToken: Swift::Bool)
   @objc public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String)
   @objc public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String, gatewayType: Swift::String?, errorCode: Swift::String?)
+  @objc public static func pazeSetupCompleted(success: Swift::Bool)
+  @objc public static func pazeCheckoutReview()
+  @objc public static func pazeCheckoutCompleted(success: Swift::Bool, durationMs: Swift::Int64)
+  @objc public static func pazeError(errorCode: Swift::String)
+  @objc public static func pazeBackendCall(step: Swift::String, durationMs: Swift::Int64)
+  @objc public static func pazeButtonImpression(surface: Swift::String)
+  @objc public static func pazeButtonImpression(surface: Swift::String, module: Swift::String)
+  @objc public static func pazeCheckoutPresented(surface: Swift::String)
+  @objc public static func pazeCheckoutPresented(surface: Swift::String, module: Swift::String)
   @objc public static func apmCheckoutCompleted(provider: Swift::String, paymentType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
   @objc public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
   @objc public static func securityCheckCompleted(isCompromised: Swift::Bool, signals: Swift::String, durationMs: Swift::Int64)
@@ -2130,9 +2158,11 @@ public enum AdditionalFieldAPISafety {
   @objc public func setNumberFormat(cardNumberFormatRawValue: Swift::Int)
   @objc public func toggleMask()
   public func createCreditCard(additionalFields: [SpreedlyCore::AdditionalField : Swift::String] = [:], metadata: [Swift::String : Swift::String]? = nil, shouldRetain: Swift::Bool? = false, eligibleForCardUpdater: Swift::Bool? = nil, mandate: SpreedlyCore::SpreedlyMandate? = nil) -> SpreedlyCore::PaymentProcessingResult
+  public func createCreditCard(additionalFields: [SpreedlyCore::AdditionalField : Swift::String] = [:], metadata: [Swift::String : Swift::String]? = nil, shouldRetain: Swift::Bool? = false, eligibleForCardUpdater: Swift::Bool? = nil, mandate: SpreedlyCore::SpreedlyMandate? = nil, resetFormOnSuccess: Swift::Bool) -> SpreedlyCore::PaymentProcessingResult
   @objc public func createCreditCardObjC(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?) -> SpreedlyCore::PaymentProcessingResult
   @objc(createCreditCardObjCWithAdditionalFields:metadata:eligibleForCardUpdater:) public func createCreditCardObjCWithEligibleForCardUpdater(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?, eligibleForCardUpdater: Foundation::NSNumber?) -> SpreedlyCore::PaymentProcessingResult
   @objc(createCreditCardObjCWithAdditionalFields:metadata:eligibleForCardUpdater:mandate:) public func createCreditCardObjCWithMandate(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?, eligibleForCardUpdater: Foundation::NSNumber?, mandate: [Swift::String : Any]?) -> SpreedlyCore::PaymentProcessingResult
+  @objc(createCreditCardObjCWithAdditionalFields:metadata:eligibleForCardUpdater:mandate:resetFormOnSuccess:) public func createCreditCardObjCWithResetFormOnSuccess(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?, eligibleForCardUpdater: Foundation::NSNumber?, mandate: [Swift::String : Any]?, resetFormOnSuccess: Swift::Bool) -> SpreedlyCore::PaymentProcessingResult
   @objc public static let bankAccountSheetModule: Swift::String
   @discardableResult
   public func createBankAccount(additionalFields: [SpreedlyCore::AdditionalField : Swift::String] = [:], bankAccountType: SpreedlyCore::BankAccountType? = nil, bankAccountHolderType: SpreedlyCore::BankAccountHolderType? = nil, bankName: Swift::String? = nil, metadata: [Swift::String : Swift::String]? = nil, allowBlankName: Swift::Bool? = nil, shouldRetain: Swift::Bool? = false, mandate: SpreedlyCore::SpreedlyMandate? = nil) -> SpreedlyCore::PaymentProcessingResult
