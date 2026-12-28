@@ -334,6 +334,12 @@ public struct MPANMetadata : Swift::Decodable {
   @objc final public let state: Swift::String?
   @objc final public let zip: Swift::String?
   @objc public init(paymentMethodType: SpreedlyCore::OffsitePaymentMethodType, redirectUrl: Swift::String? = nil, email: Swift::String? = nil, fullName: Swift::String? = nil, firstName: Swift::String? = nil, lastName: Swift::String? = nil, documentId: SpreedlyCore::DocumentId? = nil, country: Swift::String? = nil, countryCode: Swift::String? = nil, phoneNumber: Swift::String? = nil, address1: Swift::String? = nil, address2: Swift::String? = nil, city: Swift::String? = nil, state: Swift::String? = nil, zip: Swift::String? = nil)
+  @objc override dynamic public var description: Swift::String {
+    @objc get
+  }
+  @objc override dynamic public var debugDescription: Swift::String {
+    @objc get
+  }
   @objc deinit
 }
 public struct OffsitePaymentMethodRequest : SpreedlyCore::NetworkRequest, Swift::Sendable {
@@ -347,6 +353,31 @@ public struct OffsitePaymentMethodRequest : SpreedlyCore::NetworkRequest, Swift:
   public let shouldCache: Swift::Bool
   public let cachePolicy: Foundation::URLRequest.Foundation::CachePolicy
   public init(config: SpreedlyCore::OffsitePaymentConfig, auth: any SpreedlyCore::SpreedlyConfigGenerator)
+}
+@_spi(SpreedlySDKInternal) public enum OffsiteRequiredFields {
+  @_spi(SpreedlySDKInternal) public struct Missing : Swift::Equatable {
+    @_spi(SpreedlySDKInternal) public let key: Swift::String
+    @_spi(SpreedlySDKInternal) public let field: SpreedlyCore::FormFieldType
+    @_spi(SpreedlySDKInternal) public init(key: Swift::String, field: SpreedlyCore::FormFieldType)
+    @_spi(SpreedlySDKInternal) public static func == (a: SpreedlyCore::OffsiteRequiredFields.SpreedlyCore::Missing, b: SpreedlyCore::OffsiteRequiredFields.SpreedlyCore::Missing) -> Swift::Bool
+  }
+}
+@_spi(SpreedlySDKInternal) public struct ModuleTokenizeRequest {
+  @_spi(SpreedlySDKInternal) public let paymentMethodType: Swift::String
+  @_spi(SpreedlySDKInternal) public let missingRequiredFields: [SpreedlyCore::OffsiteRequiredFields.SpreedlyCore::Missing]
+  @_spi(SpreedlySDKInternal) public let email: Swift::String?
+  @_spi(SpreedlySDKInternal) public let fullName: Swift::String?
+  @_spi(SpreedlySDKInternal) public let firstName: Swift::String?
+  @_spi(SpreedlySDKInternal) public let lastName: Swift::String?
+  @_spi(SpreedlySDKInternal) public let address1: Swift::String?
+  @_spi(SpreedlySDKInternal) public let address2: Swift::String?
+  @_spi(SpreedlySDKInternal) public let city: Swift::String?
+  @_spi(SpreedlySDKInternal) public let state: Swift::String?
+  @_spi(SpreedlySDKInternal) public let zip: Swift::String?
+  @_spi(SpreedlySDKInternal) public let country: Swift::String?
+  @_spi(SpreedlySDKInternal) public let countryCode: Swift::String?
+  @_spi(SpreedlySDKInternal) public let phoneNumber: Swift::String?
+  @_spi(SpreedlySDKInternal) public init(paymentMethodType: Swift::String, missingRequiredFields: [SpreedlyCore::OffsiteRequiredFields.SpreedlyCore::Missing], email: Swift::String?, fullName: Swift::String?, firstName: Swift::String?, lastName: Swift::String?, address1: Swift::String?, address2: Swift::String?, city: Swift::String?, state: Swift::String?, zip: Swift::String?, country: Swift::String?, countryCode: Swift::String?, phoneNumber: Swift::String?)
 }
 public protocol RecacheRequestProtocol : SpreedlyCore::NetworkRequest {
   var paymentMethodToken: Swift::String { get }
@@ -1102,6 +1133,9 @@ extension SpreedlyCore::SPLEndpoints {
   public static var spreedlyBaseURL: Swift::String {
     get
   }
+  public static var spreedlyPaymentMethodsPath: Swift::String {
+    get
+  }
   public static var spreedlyTransactionPrefix: Swift::String {
     get
   }
@@ -1109,6 +1143,15 @@ extension SpreedlyCore::SPLEndpoints {
     get
   }
   public static func stripeRedirectURL(transactionToken: Swift::String) -> Swift::String
+  public static var pazeCheckoutHostSandboxPublic: Swift::String {
+    get
+  }
+  public static var pazeCheckoutHostUATPublic: Swift::String {
+    get
+  }
+  public static var pazeCheckoutHostProductionPublic: Swift::String {
+    get
+  }
 }
 @objc public enum CardNumberFormat : Swift::Int, Swift::CaseIterable, Swift::Sendable {
   case pretty = 0
@@ -1170,6 +1213,8 @@ public enum LogLevel : Swift::Int, Swift::CaseIterable, Swift::Comparable {
     get
   }
 }
+@_spi(SpreedlySDKInternal) public let afterpayPaymentMethodType: Swift::String
+@_spi(SpreedlySDKInternal) public func offsitePaymentMethodType(of transaction: SpreedlyCore::TransactionStatusTransaction?) -> Swift::String?
 public protocol SpreedlyLogger : AnyObject {
   var minLogLevel: SpreedlyCore::LogLevel { get }
   func verbose(tag: Swift::String, message: Swift::String, error: (any Swift::Error)?)
@@ -1199,8 +1244,16 @@ public enum TelemetryEvents {
   public static func threedsStarted(flowType: Swift::String, gatewayType: Swift::String? = nil)
   public static func threedsFlowRouted(threedsType: Swift::String, gatewayType: Swift::String? = nil, hasManagedOrderToken: Swift::Bool)
   public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String, gatewayType: Swift::String? = nil, errorCode: Swift::String? = nil)
+  public static func pazeSetupCompleted(success: Swift::Bool, module: Swift::String = "paze")
+  public static func pazeButtonImpression(surface: Swift::String, module: Swift::String = "paze")
+  public static func pazeCheckoutPresented(surface: Swift::String, module: Swift::String = "paze")
+  public static func pazeCheckoutReview(durationMs: Swift::Int64 = -1, step: Swift::String = "review", module: Swift::String = "paze")
+  public static func pazeBackendCall(step: Swift::String, durationMs: Swift::Int64, module: Swift::String = "paze")
+  public static func pazeCheckoutCompleted(success: Swift::Bool, durationMs: Swift::Int64, module: Swift::String = "paze")
+  public static func pazeError(errorCode: Swift::String, step: Swift::String? = nil, failureSource: Swift::String? = nil, durationMs: Swift::Int64? = nil, errorType: Swift::String? = nil, module: Swift::String = "paze")
   public static func apmCheckoutCompleted(provider: Swift::String, paymentType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
-  public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
+  public static func offsitePaymentStarted(paymentMethodType: Swift::String, stage: Swift::String, module: Swift::String = "offsite")
+  public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64, stage: Swift::String? = nil, errorCode: Swift::String? = nil, errorType: Swift::String? = nil, module: Swift::String = "offsite")
   public static func securityCheckCompleted(isCompromised: Swift::Bool, signals: Swift::String, durationMs: Swift::Int64)
   public static func sdkInitBlocked(reason: Swift::String, signals: Swift::String)
   public static func deviceDataCollected(provider: Swift::String, success: Swift::Bool, durationMs: Swift::Int64, errorType: Swift::String? = nil)
@@ -1245,8 +1298,19 @@ extension SpreedlyCore::TelemetryEvents {
   @objc public static func threedsFlowRouted(threedsType: Swift::String, gatewayType: Swift::String?, hasManagedOrderToken: Swift::Bool)
   @objc public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String)
   @objc public static func threedsCompleted(flowType: Swift::String, durationMs: Swift::Int64, success: Swift::Bool, outcome: Swift::String, gatewayType: Swift::String?, errorCode: Swift::String?)
+  @objc public static func pazeSetupCompleted(success: Swift::Bool)
+  @objc public static func pazeCheckoutReview()
+  @objc public static func pazeCheckoutCompleted(success: Swift::Bool, durationMs: Swift::Int64)
+  @objc public static func pazeError(errorCode: Swift::String)
+  @objc public static func pazeBackendCall(step: Swift::String, durationMs: Swift::Int64)
+  @objc public static func pazeButtonImpression(surface: Swift::String)
+  @objc public static func pazeButtonImpression(surface: Swift::String, module: Swift::String)
+  @objc public static func pazeCheckoutPresented(surface: Swift::String)
+  @objc public static func pazeCheckoutPresented(surface: Swift::String, module: Swift::String)
   @objc public static func apmCheckoutCompleted(provider: Swift::String, paymentType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
   @objc public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
+  @objc public static func offsitePaymentCompleted(paymentMethodType: Swift::String, success: Swift::Bool, durationMs: Swift::Int64, stage: Swift::String?, errorCode: Swift::String?, errorType: Swift::String?)
+  @objc public static func offsitePaymentStarted(paymentMethodType: Swift::String, stage: Swift::String)
   @objc public static func securityCheckCompleted(isCompromised: Swift::Bool, signals: Swift::String, durationMs: Swift::Int64)
   @objc public static func sdkInitBlocked(reason: Swift::String, signals: Swift::String)
   @objc public static func deviceDataCollected(provider: Swift::String, success: Swift::Bool, durationMs: Swift::Int64)
@@ -1384,6 +1448,11 @@ extension SpreedlyCore::TelemetryEvents {
   @objc public var state: Swift::String? {
     get
   }
+  @objc public var transactionToken: Swift::String? {
+    get
+  }
+  @_spi(SpreedlySDKInternal) @nonobjc public func spiSetState(_ state: Swift::String?)
+  @_spi(SpreedlySDKInternal) @nonobjc public func spiSetTransactionToken(_ token: Swift::String?)
   @objc public var shouldRetain: Swift::Bool {
     get
   }
@@ -1892,6 +1961,12 @@ public protocol SPLAdditionalFieldValidator : AnyObject {
   public var $resetFields: Combine::Published<Swift::Bool>.Combine::Publisher {
     get
   }
+  @_spi(SpreedlySDKInternal) @objc @Combine::Published<Swift::Bool> @_projectedValueProperty($resetSecurityCodeField) public var resetSecurityCodeField: Swift::Bool {
+    @_spi(SpreedlySDKInternal) @objc get
+  }
+  @_spi(SpreedlySDKInternal) public var $resetSecurityCodeField: Combine::Published<Swift::Bool>.Combine::Publisher {
+    @_spi(SpreedlySDKInternal) get
+  }
   @objc @Combine::Published<Swift::Bool> @_projectedValueProperty($forceFieldErrorDisplay) public var forceFieldErrorDisplay: Swift::Bool {
     @objc get
   }
@@ -2202,9 +2277,11 @@ public enum AdditionalFieldAPISafety {
   @objc public func setNumberFormat(cardNumberFormatRawValue: Swift::Int)
   @objc public func toggleMask()
   public func createCreditCard(additionalFields: [SpreedlyCore::AdditionalField : Swift::String] = [:], metadata: [Swift::String : Swift::String]? = nil, shouldRetain: Swift::Bool? = false, eligibleForCardUpdater: Swift::Bool? = nil, mandate: SpreedlyCore::SpreedlyMandate? = nil) -> SpreedlyCore::PaymentProcessingResult
+  public func createCreditCard(additionalFields: [SpreedlyCore::AdditionalField : Swift::String] = [:], metadata: [Swift::String : Swift::String]? = nil, shouldRetain: Swift::Bool? = false, eligibleForCardUpdater: Swift::Bool? = nil, mandate: SpreedlyCore::SpreedlyMandate? = nil, resetFormOnSuccess: Swift::Bool) -> SpreedlyCore::PaymentProcessingResult
   @objc public func createCreditCardObjC(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?) -> SpreedlyCore::PaymentProcessingResult
   @objc(createCreditCardObjCWithAdditionalFields:metadata:eligibleForCardUpdater:) public func createCreditCardObjCWithEligibleForCardUpdater(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?, eligibleForCardUpdater: Foundation::NSNumber?) -> SpreedlyCore::PaymentProcessingResult
   @objc(createCreditCardObjCWithAdditionalFields:metadata:eligibleForCardUpdater:mandate:) public func createCreditCardObjCWithMandate(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?, eligibleForCardUpdater: Foundation::NSNumber?, mandate: [Swift::String : Any]?) -> SpreedlyCore::PaymentProcessingResult
+  @objc(createCreditCardObjCWithAdditionalFields:metadata:eligibleForCardUpdater:mandate:resetFormOnSuccess:) public func createCreditCardObjCWithResetFormOnSuccess(additionalFields: [Swift::String : Swift::String], metadata: [Swift::String : Swift::String]?, eligibleForCardUpdater: Foundation::NSNumber?, mandate: [Swift::String : Any]?, resetFormOnSuccess: Swift::Bool) -> SpreedlyCore::PaymentProcessingResult
   @objc public static let bankAccountSheetModule: Swift::String
   @discardableResult
   public func createBankAccount(additionalFields: [SpreedlyCore::AdditionalField : Swift::String] = [:], bankAccountType: SpreedlyCore::BankAccountType? = nil, bankAccountHolderType: SpreedlyCore::BankAccountHolderType? = nil, bankName: Swift::String? = nil, metadata: [Swift::String : Swift::String]? = nil, allowBlankName: Swift::Bool? = nil, shouldRetain: Swift::Bool? = false, mandate: SpreedlyCore::SpreedlyMandate? = nil) -> SpreedlyCore::PaymentProcessingResult
@@ -2273,6 +2350,9 @@ extension SpreedlyCore::Spreedly {
   @_spi(SpreedlySDKInternal) @objc dynamic public func isPreserveDropInFormOnRotationScheduled() -> Swift::Bool
   @_spi(SpreedlySDKInternal) @objc @available(*, deprecated, renamed: "isPreserveDropInFormOnRotationScheduled()")
   dynamic public func isDropInPreserveStateScheduled() -> Swift::Bool
+}
+@_spi(SpreedlySDKInternal) extension SpreedlyCore::Spreedly {
+  @_spi(SpreedlySDKInternal) @nonobjc public func tokenizeWithoutPublishing(_ request: SpreedlyCore::ModuleTokenizeRequest, module: Swift::String, methodName: Swift::String) async -> SpreedlyCore::PaymentResult
 }
 public enum SpreedlySDK {
   public static let version: Swift::String

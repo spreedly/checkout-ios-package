@@ -591,6 +591,9 @@ SWIFT_CLASS("_TtC12SpreedlyCore20OffsitePaymentConfig")
 @property (nonatomic, readonly, copy) NSString * _Nullable state;
 @property (nonatomic, readonly, copy) NSString * _Nullable zip;
 - (nonnull instancetype)initWithPaymentMethodType:(enum OffsitePaymentMethodType)paymentMethodType redirectUrl:(NSString * _Nullable)redirectUrl email:(NSString * _Nullable)email fullName:(NSString * _Nullable)fullName firstName:(NSString * _Nullable)firstName lastName:(NSString * _Nullable)lastName documentId:(DocumentId * _Nullable)documentId country:(NSString * _Nullable)country countryCode:(NSString * _Nullable)countryCode phoneNumber:(NSString * _Nullable)phoneNumber address1:(NSString * _Nullable)address1 address2:(NSString * _Nullable)address2 city:(NSString * _Nullable)city state:(NSString * _Nullable)state zip:(NSString * _Nullable)zip OBJC_DESIGNATED_INITIALIZER;
+/// Customer fields are personal data, so only the names of the fields that are set are listed.
+@property (nonatomic, readonly, copy) NSString * _Nonnull description;
+@property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
@@ -762,6 +765,8 @@ SWIFT_CLASS("_TtC12SpreedlyCore13PaymentResult")
 @property (nonatomic, readonly, strong) NSDictionary * _Nullable paymentResponseDictionary;
 /// The transaction state (when available).
 @property (nonatomic, readonly, copy) NSString * _Nullable state;
+/// The transaction token associated with this payment result (when available, e.g. from native Afterpay or status mapping).
+@property (nonatomic, readonly, copy) NSString * _Nullable transactionToken;
 /// Indicates if the card should be retained for future payments (only available for successful payments from CardFormDropIn).
 /// This value is passed from UI to merchant and is not sent to the API.
 /// Defaults to false. Always false for recache operations.
@@ -1025,6 +1030,19 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nu
 /// representation fails tokenization with an error naming the key path.
 ///
 - (PaymentProcessingResult * _Nonnull)createCreditCardObjCWithAdditionalFields:(NSDictionary<NSString *, NSString *> * _Nonnull)additionalFields metadata:(NSDictionary<NSString *, NSString *> * _Nullable)metadata eligibleForCardUpdater:(NSNumber * _Nullable)eligibleForCardUpdater mandate:(NSDictionary<NSString *, id> * _Nullable)mandate SWIFT_WARN_UNUSED_RESULT;
+/// Objective-C overload that also controls whether the form is cleared after a successful
+/// tokenization. See <code>createCreditCard(additionalFields:metadata:shouldRetain:eligibleForCardUpdater:mandate:resetFormOnSuccess:)</code>.
+/// \param additionalFields Additional field strings keyed by field name.
+///
+/// \param metadata Optional metadata for the transaction.
+///
+/// \param eligibleForCardUpdater <code>NSNumber</code> wrapping <code>YES</code> / <code>NO</code>; <code>nil</code> means unset.
+///
+/// \param mandate Optional opaque mandate; omitted when nil or empty.
+///
+/// \param resetFormOnSuccess <code>NO</code> keeps the fields after success and clears only the security code.
+///
+- (PaymentProcessingResult * _Nonnull)createCreditCardObjCWithAdditionalFields:(NSDictionary<NSString *, NSString *> * _Nonnull)additionalFields metadata:(NSDictionary<NSString *, NSString *> * _Nullable)metadata eligibleForCardUpdater:(NSNumber * _Nullable)eligibleForCardUpdater mandate:(NSDictionary<NSString *, id> * _Nullable)mandate resetFormOnSuccess:(BOOL)resetFormOnSuccess SWIFT_WARN_UNUSED_RESULT;
 /// Telemetry module string for the bank-account drop-in. Emitted as <code>module</code> on
 /// <code>payment_sheet_presented</code>, <code>payment_sheet_dismissed</code>, and <code>validation_failed</code>
 /// so cross-platform dashboards can group ACH events under a single tag.
@@ -1440,8 +1458,19 @@ SWIFT_CLASS("_TtC12SpreedlyCore27SpreedlyTelemetryObjCBridge")
 + (void)threedsFlowRoutedWithThreedsType:(NSString * _Nonnull)threedsType gatewayType:(NSString * _Nullable)gatewayType hasManagedOrderToken:(BOOL)hasManagedOrderToken;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome gatewayType:(NSString * _Nullable)gatewayType errorCode:(NSString * _Nullable)errorCode;
++ (void)pazeSetupCompletedWithSuccess:(BOOL)success;
++ (void)pazeCheckoutReview;
++ (void)pazeCheckoutCompletedWithSuccess:(BOOL)success durationMs:(int64_t)durationMs;
++ (void)pazeErrorWithErrorCode:(NSString * _Nonnull)errorCode;
++ (void)pazeBackendCallWithStep:(NSString * _Nonnull)step durationMs:(int64_t)durationMs;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
 + (void)apmCheckoutCompletedWithProvider:(NSString * _Nonnull)provider paymentType:(NSString * _Nonnull)paymentType success:(BOOL)success durationMs:(int64_t)durationMs;
 + (void)offsitePaymentCompletedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType success:(BOOL)success durationMs:(int64_t)durationMs;
++ (void)offsitePaymentCompletedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType success:(BOOL)success durationMs:(int64_t)durationMs stage:(NSString * _Nullable)stage errorCode:(NSString * _Nullable)errorCode errorType:(NSString * _Nullable)errorType;
++ (void)offsitePaymentStartedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType stage:(NSString * _Nonnull)stage;
 + (void)securityCheckCompletedWithIsCompromised:(BOOL)isCompromised signals:(NSString * _Nonnull)signals durationMs:(int64_t)durationMs;
 + (void)sdkInitBlockedWithReason:(NSString * _Nonnull)reason signals:(NSString * _Nonnull)signals;
 + (void)deviceDataCollectedWithProvider:(NSString * _Nonnull)provider success:(BOOL)success durationMs:(int64_t)durationMs;
@@ -1465,6 +1494,8 @@ SWIFT_CLASS("_TtC12SpreedlyCore17SpreedlyUIManager")
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) SpreedlyUIManager * _Nonnull shared;)
 + (SpreedlyUIManager * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, readonly) BOOL resetFields;
+/// Fires once when only the security code field should clear, after a success that keeps the form.
+@property (nonatomic, readonly) BOOL resetSecurityCodeField;
 @property (nonatomic, readonly) BOOL forceFieldErrorDisplay;
 @property (nonatomic, readonly) BOOL spreedlyParamsUpdated;
 /// Number of fields currently showing a custom-validator message.
@@ -2237,6 +2268,9 @@ SWIFT_CLASS("_TtC12SpreedlyCore20OffsitePaymentConfig")
 @property (nonatomic, readonly, copy) NSString * _Nullable state;
 @property (nonatomic, readonly, copy) NSString * _Nullable zip;
 - (nonnull instancetype)initWithPaymentMethodType:(enum OffsitePaymentMethodType)paymentMethodType redirectUrl:(NSString * _Nullable)redirectUrl email:(NSString * _Nullable)email fullName:(NSString * _Nullable)fullName firstName:(NSString * _Nullable)firstName lastName:(NSString * _Nullable)lastName documentId:(DocumentId * _Nullable)documentId country:(NSString * _Nullable)country countryCode:(NSString * _Nullable)countryCode phoneNumber:(NSString * _Nullable)phoneNumber address1:(NSString * _Nullable)address1 address2:(NSString * _Nullable)address2 city:(NSString * _Nullable)city state:(NSString * _Nullable)state zip:(NSString * _Nullable)zip OBJC_DESIGNATED_INITIALIZER;
+/// Customer fields are personal data, so only the names of the fields that are set are listed.
+@property (nonatomic, readonly, copy) NSString * _Nonnull description;
+@property (nonatomic, readonly, copy) NSString * _Nonnull debugDescription;
 - (nonnull instancetype)init SWIFT_UNAVAILABLE;
 + (nonnull instancetype)new SWIFT_UNAVAILABLE_MSG("-init is unavailable");
 @end
@@ -2408,6 +2442,8 @@ SWIFT_CLASS("_TtC12SpreedlyCore13PaymentResult")
 @property (nonatomic, readonly, strong) NSDictionary * _Nullable paymentResponseDictionary;
 /// The transaction state (when available).
 @property (nonatomic, readonly, copy) NSString * _Nullable state;
+/// The transaction token associated with this payment result (when available, e.g. from native Afterpay or status mapping).
+@property (nonatomic, readonly, copy) NSString * _Nullable transactionToken;
 /// Indicates if the card should be retained for future payments (only available for successful payments from CardFormDropIn).
 /// This value is passed from UI to merchant and is not sent to the API.
 /// Defaults to false. Always false for recache operations.
@@ -2671,6 +2707,19 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, copy) NSString * _Nu
 /// representation fails tokenization with an error naming the key path.
 ///
 - (PaymentProcessingResult * _Nonnull)createCreditCardObjCWithAdditionalFields:(NSDictionary<NSString *, NSString *> * _Nonnull)additionalFields metadata:(NSDictionary<NSString *, NSString *> * _Nullable)metadata eligibleForCardUpdater:(NSNumber * _Nullable)eligibleForCardUpdater mandate:(NSDictionary<NSString *, id> * _Nullable)mandate SWIFT_WARN_UNUSED_RESULT;
+/// Objective-C overload that also controls whether the form is cleared after a successful
+/// tokenization. See <code>createCreditCard(additionalFields:metadata:shouldRetain:eligibleForCardUpdater:mandate:resetFormOnSuccess:)</code>.
+/// \param additionalFields Additional field strings keyed by field name.
+///
+/// \param metadata Optional metadata for the transaction.
+///
+/// \param eligibleForCardUpdater <code>NSNumber</code> wrapping <code>YES</code> / <code>NO</code>; <code>nil</code> means unset.
+///
+/// \param mandate Optional opaque mandate; omitted when nil or empty.
+///
+/// \param resetFormOnSuccess <code>NO</code> keeps the fields after success and clears only the security code.
+///
+- (PaymentProcessingResult * _Nonnull)createCreditCardObjCWithAdditionalFields:(NSDictionary<NSString *, NSString *> * _Nonnull)additionalFields metadata:(NSDictionary<NSString *, NSString *> * _Nullable)metadata eligibleForCardUpdater:(NSNumber * _Nullable)eligibleForCardUpdater mandate:(NSDictionary<NSString *, id> * _Nullable)mandate resetFormOnSuccess:(BOOL)resetFormOnSuccess SWIFT_WARN_UNUSED_RESULT;
 /// Telemetry module string for the bank-account drop-in. Emitted as <code>module</code> on
 /// <code>payment_sheet_presented</code>, <code>payment_sheet_dismissed</code>, and <code>validation_failed</code>
 /// so cross-platform dashboards can group ACH events under a single tag.
@@ -3086,8 +3135,19 @@ SWIFT_CLASS("_TtC12SpreedlyCore27SpreedlyTelemetryObjCBridge")
 + (void)threedsFlowRoutedWithThreedsType:(NSString * _Nonnull)threedsType gatewayType:(NSString * _Nullable)gatewayType hasManagedOrderToken:(BOOL)hasManagedOrderToken;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome;
 + (void)threedsCompletedWithFlowType:(NSString * _Nonnull)flowType durationMs:(int64_t)durationMs success:(BOOL)success outcome:(NSString * _Nonnull)outcome gatewayType:(NSString * _Nullable)gatewayType errorCode:(NSString * _Nullable)errorCode;
++ (void)pazeSetupCompletedWithSuccess:(BOOL)success;
++ (void)pazeCheckoutReview;
++ (void)pazeCheckoutCompletedWithSuccess:(BOOL)success durationMs:(int64_t)durationMs;
++ (void)pazeErrorWithErrorCode:(NSString * _Nonnull)errorCode;
++ (void)pazeBackendCallWithStep:(NSString * _Nonnull)step durationMs:(int64_t)durationMs;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeButtonImpressionWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface;
++ (void)pazeCheckoutPresentedWithSurface:(NSString * _Nonnull)surface module:(NSString * _Nonnull)module_;
 + (void)apmCheckoutCompletedWithProvider:(NSString * _Nonnull)provider paymentType:(NSString * _Nonnull)paymentType success:(BOOL)success durationMs:(int64_t)durationMs;
 + (void)offsitePaymentCompletedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType success:(BOOL)success durationMs:(int64_t)durationMs;
++ (void)offsitePaymentCompletedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType success:(BOOL)success durationMs:(int64_t)durationMs stage:(NSString * _Nullable)stage errorCode:(NSString * _Nullable)errorCode errorType:(NSString * _Nullable)errorType;
++ (void)offsitePaymentStartedWithPaymentMethodType:(NSString * _Nonnull)paymentMethodType stage:(NSString * _Nonnull)stage;
 + (void)securityCheckCompletedWithIsCompromised:(BOOL)isCompromised signals:(NSString * _Nonnull)signals durationMs:(int64_t)durationMs;
 + (void)sdkInitBlockedWithReason:(NSString * _Nonnull)reason signals:(NSString * _Nonnull)signals;
 + (void)deviceDataCollectedWithProvider:(NSString * _Nonnull)provider success:(BOOL)success durationMs:(int64_t)durationMs;
@@ -3111,6 +3171,8 @@ SWIFT_CLASS("_TtC12SpreedlyCore17SpreedlyUIManager")
 SWIFT_CLASS_PROPERTY(@property (nonatomic, class, readonly, strong) SpreedlyUIManager * _Nonnull shared;)
 + (SpreedlyUIManager * _Nonnull)shared SWIFT_WARN_UNUSED_RESULT;
 @property (nonatomic, readonly) BOOL resetFields;
+/// Fires once when only the security code field should clear, after a success that keeps the form.
+@property (nonatomic, readonly) BOOL resetSecurityCodeField;
 @property (nonatomic, readonly) BOOL forceFieldErrorDisplay;
 @property (nonatomic, readonly) BOOL spreedlyParamsUpdated;
 /// Number of fields currently showing a custom-validator message.

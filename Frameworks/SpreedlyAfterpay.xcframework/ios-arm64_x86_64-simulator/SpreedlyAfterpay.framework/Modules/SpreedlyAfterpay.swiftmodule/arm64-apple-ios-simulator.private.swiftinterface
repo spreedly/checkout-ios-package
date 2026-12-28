@@ -1,0 +1,503 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target arm64-apple-ios16.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name SpreedlyAfterpay
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
+import Combine
+import Foundation
+@_spi(SpreedlySDKInternal) import SpreedlyCore
+@_spi(SpreedlySDKInternal) import SpreedlyUI
+import Swift
+import SwiftUI
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc public enum AfterpayButtonKind : Swift::Int, Swift::CaseIterable {
+  case buyNow
+  case checkout
+  case payNow
+  case continueWith
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayButtonKind]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayButtonKind] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayColorPalette : Swift::Int, Swift::CaseIterable {
+  case `default`
+  case alt
+  case darkMono
+  case lightMono
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayColorPalette]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayColorPalette] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayBreakdownIntroText : Swift::Int, Swift::CaseIterable {
+  case or
+  case orTitle
+  case pay
+  case payTitle
+  case make
+  case makeTitle
+  case payIn
+  case payInTitle
+  case `in`
+  case inTitle
+  case empty
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayBreakdownIntroText]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayBreakdownIntroText] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayLogoType : Swift::Int, Swift::CaseIterable {
+  case badge
+  case lockup
+  case compactBadge
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayLogoType]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayLogoType] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayMoreInfoLinkStyle : Swift::Int, Swift::CaseIterable {
+  case circledInfoIcon
+  case moreInfoText
+  case learnMoreText
+  case none
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayMoreInfoLinkStyle]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayMoreInfoLinkStyle] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayMoreInfoModalTheme : Swift::Int, Swift::CaseIterable {
+  case mint
+  case white
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayMoreInfoModalTheme]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayMoreInfoModalTheme] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayLogoStyle : Swift::Int, Swift::CaseIterable {
+  case lockup
+  case badge
+  case compactBadge
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayLogoStyle]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayLogoStyle] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @_inheritsConvenienceInitializers @objcMembers final public class AfterpayButtonAppearance : ObjectiveC::NSObject {
+  @objc final public var buttonKind: SpreedlyAfterpay::AfterpayButtonKind
+  @objc final public var buttonLightPalette: SpreedlyAfterpay::AfterpayColorPalette
+  @objc final public var buttonDarkPalette: SpreedlyAfterpay::AfterpayColorPalette
+  @objc final public var showPriceBreakdown: Swift::Bool
+  @objc final public var priceBreakdown: SpreedlyAfterpay::AfterpayPriceBreakdownAppearance
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc public enum AfterpayCancelReason : Swift::Int {
+  case userInitiated
+  case unretrievableURL
+  case networkError
+  case invalidURL
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public protocol AfterpayCheckoutHandler {
+  @objc func reportApproved(transactionToken: Swift::String, checkoutToken: Swift::String, completion: @escaping ((any Swift::Error)?) -> Swift::Void)
+  @objc func reportCancelled(transactionToken: Swift::String, reason: SpreedlyAfterpay::AfterpayCancelReason, completion: @escaping ((any Swift::Error)?) -> Swift::Void)
+}
+@objc @_inheritsConvenienceInitializers @objcMembers final public class AfterpayCheckoutOptions : ObjectiveC::NSObject {
+  @objc final public var buyNow: Swift::Bool
+  @objc final public var pickup: Swift::Bool
+  @objc final public var shippingOptionRequired: Swift::Bool
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc public enum AfterpayEnvironment : Swift::Int {
+  case sandbox
+  case production
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @objcMembers final public class AfterpayConfiguration : ObjectiveC::NSObject {
+  @objc final public let minimumAmount: Swift::String?
+  @objc final public let maximumAmount: Swift::String
+  @objc final public let currencyCode: Swift::String
+  @objc final public let locale: Foundation::Locale
+  @objc final public let environment: SpreedlyAfterpay::AfterpayEnvironment
+  @objc final public let consumerLocale: Foundation::Locale?
+  @objc convenience public init(minimumAmount: Swift::String?, maximumAmount: Swift::String, currencyCode: Swift::String, locale: Foundation::Locale, environment: SpreedlyAfterpay::AfterpayEnvironment)
+  @objc public init(minimumAmount: Swift::String?, maximumAmount: Swift::String, currencyCode: Swift::String, locale: Foundation::Locale, environment: SpreedlyAfterpay::AfterpayEnvironment, consumerLocale: Foundation::Locale?)
+  @objc deinit
+}
+@objc public enum AfterpayConfigurationError : Swift::Int, Swift::Error, Foundation::LocalizedError {
+  case invalidCurrencyCode
+  case invalidMaximumAmount
+  case invalidMinimumAmount
+  case minimumExceedsMaximum
+  case invalidLocale
+  case checkoutInProgress
+  case afterpayConfigurationFailed
+  public var errorDescription: Swift::String? {
+    get
+  }
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public static var _nsErrorDomain: Swift::String {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayFlowState : Swift::Int, Swift::CaseIterable {
+  case idle
+  case creatingPaymentMethod
+  case creatingPurchase
+  case checkout
+  case reporting
+  case verifying
+  public init?(rawValue: Swift::Int)
+  public typealias AllCases = [SpreedlyAfterpay::AfterpayFlowState]
+  public typealias RawValue = Swift::Int
+  nonisolated public static var allCases: [SpreedlyAfterpay::AfterpayFlowState] {
+    get
+  }
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class AfterpayFlowStateObservation : ObjectiveC::NSObject {
+  @objc final public func cancel()
+  @objc deinit
+}
+@objc @_inheritsConvenienceInitializers @objcMembers final public class AfterpayPriceBreakdownAppearance : ObjectiveC::NSObject {
+  @objc final public var introText: SpreedlyAfterpay::AfterpayBreakdownIntroText
+  @objc final public var showInterestFreeText: Swift::Bool
+  @objc final public var showWithText: Swift::Bool
+  @objc final public var logoType: SpreedlyAfterpay::AfterpayLogoType
+  @objc final public var logoLightPalette: SpreedlyAfterpay::AfterpayColorPalette
+  @objc final public var logoDarkPalette: SpreedlyAfterpay::AfterpayColorPalette
+  @objc final public var textColor: UIKit::UIColor?
+  @objc final public var linkColor: UIKit::UIColor?
+  @objc final public var font: UIKit::UIFont?
+  @objc final public var moreInfoLinkStyle: SpreedlyAfterpay::AfterpayMoreInfoLinkStyle
+  @objc final public var moreInfoCustomLinkText: Foundation::NSAttributedString?
+  @objc final public var moreInfoModalTheme: SpreedlyAfterpay::AfterpayMoreInfoModalTheme
+  @objc final public var moreInfoShowsCrossBorderTrade: Swift::Bool
+  @objc final public var moreInfoModalId: Swift::String?
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc @objcMembers final public class AfterpayCustomer : ObjectiveC::NSObject {
+  @objc final public let email: Swift::String
+  @objc final public let fullName: Swift::String?
+  @objc final public let firstName: Swift::String?
+  @objc final public let lastName: Swift::String?
+  @objc final public let address1: Swift::String
+  @objc final public let address2: Swift::String?
+  @objc final public let city: Swift::String
+  @objc final public let state: Swift::String
+  @objc final public let zip: Swift::String
+  @objc final public let countryCode: Swift::String
+  @objc final public let phoneNumber: Swift::String?
+  @objc public init(email: Swift::String, fullName: Swift::String? = nil, firstName: Swift::String? = nil, lastName: Swift::String? = nil, address1: Swift::String, address2: Swift::String? = nil, city: Swift::String, state: Swift::String, zip: Swift::String, countryCode: Swift::String, phoneNumber: Swift::String? = nil)
+  @objc deinit
+}
+@objc @objcMembers final public class AfterpayPurchase : ObjectiveC::NSObject {
+  @objc final public let transactionToken: Swift::String
+  @objc final public let checkoutToken: Swift::String
+  @objc public init(transactionToken: Swift::String, checkoutToken: Swift::String)
+  @objc deinit
+}
+@objc public protocol AfterpayPurchaseCreator {
+  @objc(createPurchaseWithPaymentMethodToken:completion:) func createPurchase(paymentMethodToken: Swift::String, completion: @escaping (SpreedlyAfterpay::AfterpayPurchase?, (any Swift::Error)?) -> Swift::Void)
+}
+@objc public protocol AfterpayShippingHandler {
+  @objc(shippingAddressDidChange:completion:) func shippingAddressDidChange(_ address: SpreedlyAfterpay::AfterpayShippingAddress, completion: @escaping (SpreedlyAfterpay::AfterpayShippingOptionsResult) -> Swift::Void)
+  @objc(shippingOptionDidChange:completion:) func shippingOptionDidChange(_ option: SpreedlyAfterpay::AfterpayShippingOption, completion: @escaping (SpreedlyAfterpay::AfterpayShippingOptionUpdateResult?) -> Swift::Void)
+}
+@objc @objcMembers final public class AfterpayShippingAddress : ObjectiveC::NSObject {
+  @objc final public let name: Swift::String?
+  @objc final public let address1: Swift::String?
+  @objc final public let address2: Swift::String?
+  @objc final public let countryCode: Swift::String?
+  @objc final public let postcode: Swift::String?
+  @objc final public let phoneNumber: Swift::String?
+  @objc final public let state: Swift::String?
+  @objc final public let suburb: Swift::String?
+  @objc public init(name: Swift::String?, address1: Swift::String?, address2: Swift::String?, countryCode: Swift::String?, postcode: Swift::String?, phoneNumber: Swift::String?, state: Swift::String?, suburb: Swift::String?)
+  @objc deinit
+}
+@objc @objcMembers final public class AfterpayMoney : ObjectiveC::NSObject {
+  @objc final public let amount: Swift::String
+  @objc final public let currencyCode: Swift::String
+  @objc public init(amount: Swift::String, currencyCode: Swift::String)
+  @objc deinit
+}
+@objc @objcMembers final public class AfterpayShippingOption : ObjectiveC::NSObject {
+  @objc final public let identifier: Swift::String
+  @objc final public let name: Swift::String
+  @objc final public let optionDescription: Swift::String
+  @objc final public let shippingAmount: SpreedlyAfterpay::AfterpayMoney
+  @objc final public let orderAmount: SpreedlyAfterpay::AfterpayMoney
+  @objc final public let taxAmount: SpreedlyAfterpay::AfterpayMoney?
+  @objc public init(identifier: Swift::String, name: Swift::String, optionDescription: Swift::String, shippingAmount: SpreedlyAfterpay::AfterpayMoney, orderAmount: SpreedlyAfterpay::AfterpayMoney, taxAmount: SpreedlyAfterpay::AfterpayMoney?)
+  @objc deinit
+}
+@objc @objcMembers final public class AfterpayShippingOptionUpdate : ObjectiveC::NSObject {
+  @objc final public let identifier: Swift::String
+  @objc final public let shippingAmount: SpreedlyAfterpay::AfterpayMoney
+  @objc final public let orderAmount: SpreedlyAfterpay::AfterpayMoney
+  @objc final public let taxAmount: SpreedlyAfterpay::AfterpayMoney?
+  @objc public init(identifier: Swift::String, shippingAmount: SpreedlyAfterpay::AfterpayMoney, orderAmount: SpreedlyAfterpay::AfterpayMoney, taxAmount: SpreedlyAfterpay::AfterpayMoney?)
+  @objc deinit
+}
+@objc public enum AfterpayShippingOptionsError : Swift::Int {
+  case shippingAddressUnrecognized
+  case shippingAddressUnsupported
+  case serviceUnavailable
+  case badResponse
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc public enum AfterpayShippingOptionUpdateError : Swift::Int {
+  case serviceUnavailable
+  case badResponse
+  public init?(rawValue: Swift::Int)
+  public typealias RawValue = Swift::Int
+  public var rawValue: Swift::Int {
+    get
+  }
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class AfterpayShippingOptionsResult : ObjectiveC::NSObject {
+  @objc final public let shippingOptions: [SpreedlyAfterpay::AfterpayShippingOption]
+  @objc final public let failureReason: SpreedlyAfterpay::AfterpayShippingOptionsError
+  @objc final public let isFailure: Swift::Bool
+  @objc(successWithShippingOptions:) public static func success(shippingOptions: [SpreedlyAfterpay::AfterpayShippingOption]) -> SpreedlyAfterpay::AfterpayShippingOptionsResult
+  @objc(failureWithReason:) public static func failure(reason: SpreedlyAfterpay::AfterpayShippingOptionsError) -> SpreedlyAfterpay::AfterpayShippingOptionsResult
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class AfterpayShippingOptionUpdateResult : ObjectiveC::NSObject {
+  @objc final public let shippingOptionUpdate: SpreedlyAfterpay::AfterpayShippingOptionUpdate?
+  @objc final public let failureReason: SpreedlyAfterpay::AfterpayShippingOptionUpdateError
+  @objc final public let isFailure: Swift::Bool
+  @objc(successWithShippingOptionUpdate:) public static func success(shippingOptionUpdate: SpreedlyAfterpay::AfterpayShippingOptionUpdate) -> SpreedlyAfterpay::AfterpayShippingOptionUpdateResult
+  @objc(failureWithReason:) public static func failure(reason: SpreedlyAfterpay::AfterpayShippingOptionUpdateError) -> SpreedlyAfterpay::AfterpayShippingOptionUpdateResult
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class SpreedlyAfterpayCheckout : ObjectiveC::NSObject {
+  @objc(configure:handler:purchaseCreator:error:) public static func configure(_ configuration: SpreedlyAfterpay::AfterpayConfiguration, handler: any SpreedlyAfterpay::AfterpayCheckoutHandler, purchaseCreator: any SpreedlyAfterpay::AfterpayPurchaseCreator) throws
+  @objc(presentWithCustomer:amount:) public static func present(customer: SpreedlyAfterpay::AfterpayCustomer, amount: Swift::String)
+  @objc(presentWithCustomer:amount:from:shippingHandler:) public static func present(customer: SpreedlyAfterpay::AfterpayCustomer, amount: Swift::String, from viewController: UIKit::UIViewController?, shippingHandler: (any SpreedlyAfterpay::AfterpayShippingHandler)?)
+  @objc(presentWithCustomer:amount:from:shippingHandler:options:) public static func present(customer: SpreedlyAfterpay::AfterpayCustomer, amount: Swift::String, from viewController: UIKit::UIViewController?, shippingHandler: (any SpreedlyAfterpay::AfterpayShippingHandler)?, options: SpreedlyAfterpay::AfterpayCheckoutOptions)
+  @objc public static func cancel()
+  @objc public static var isConfigured: Swift::Bool {
+    @objc get
+  }
+  @objc public static var isActive: Swift::Bool {
+    @objc get
+  }
+  @objc public static var currentTransactionToken: Swift::String? {
+    @objc get
+  }
+  @objc public static var flowState: SpreedlyAfterpay::AfterpayFlowState {
+    @objc get
+  }
+  public static var flowStatePublisher: Combine::AnyPublisher<SpreedlyAfterpay::AfterpayFlowState, Swift::Never> {
+    get
+  }
+  @objc(observeFlowState:) public static func observeFlowState(_ handler: @escaping (SpreedlyAfterpay::AfterpayFlowState) -> Swift::Void) -> SpreedlyAfterpay::AfterpayFlowStateObservation
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers @_Concurrency::MainActor @preconcurrency final public class SpreedlyAfterpayLogo : UIKit::UIView {
+  @objc @_Concurrency::MainActor @preconcurrency public static let minimumWidth: CoreFoundation::CGFloat
+  @objc @_Concurrency::MainActor @preconcurrency final public var style: SpreedlyAfterpay::AfterpayLogoStyle {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var lightPalette: SpreedlyAfterpay::AfterpayColorPalette {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var darkPalette: SpreedlyAfterpay::AfterpayColorPalette {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency convenience public init(style: SpreedlyAfterpay::AfterpayLogoStyle = .lockup, lightPalette: SpreedlyAfterpay::AfterpayColorPalette = .default, darkPalette: SpreedlyAfterpay::AfterpayColorPalette = .default)
+  @objc(initWithStyle:) @_Concurrency::MainActor @preconcurrency convenience public init(style: SpreedlyAfterpay::AfterpayLogoStyle)
+  @objc deinit
+}
+@_Concurrency::MainActor @preconcurrency public struct SpreedlyAfterpayLogoView : SwiftUI::UIViewRepresentable {
+  @_Concurrency::MainActor @preconcurrency public init(style: SpreedlyAfterpay::AfterpayLogoStyle = .lockup, lightPalette: SpreedlyAfterpay::AfterpayColorPalette = .default, darkPalette: SpreedlyAfterpay::AfterpayColorPalette = .default)
+  @_Concurrency::MainActor @preconcurrency public func makeUIView(context: SpreedlyAfterpay::SpreedlyAfterpayLogoView.SwiftUI::Context) -> SpreedlyAfterpay::SpreedlyAfterpayLogo
+  @_Concurrency::MainActor @preconcurrency public func updateUIView(_ uiView: SpreedlyAfterpay::SpreedlyAfterpayLogo, context: SpreedlyAfterpay::SpreedlyAfterpayLogoView.SwiftUI::Context)
+  @_Concurrency::MainActor @preconcurrency public func sizeThatFits(_ proposal: SwiftUICore::ProposedViewSize, uiView: SpreedlyAfterpay::SpreedlyAfterpayLogo, context: SpreedlyAfterpay::SpreedlyAfterpayLogoView.SwiftUI::Context) -> CoreFoundation::CGSize?
+  public typealias Body = Swift::Never
+  public typealias Coordinator = Swift::Void
+  public typealias UIViewType = SpreedlyAfterpay::SpreedlyAfterpayLogo
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers @_Concurrency::MainActor @preconcurrency final public class SpreedlyAfterpayPriceBreakdown : UIKit::UIView {
+  @objc @_Concurrency::MainActor @preconcurrency final public var amount: Swift::String {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var appearance: SpreedlyAfterpay::AfterpayPriceBreakdownAppearance {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency convenience public init(amount: Swift::String, appearance: SpreedlyAfterpay::AfterpayPriceBreakdownAppearance = AfterpayPriceBreakdownAppearance())
+  @objc(initWithAmount:) @_Concurrency::MainActor @preconcurrency convenience public init(amount: Swift::String)
+  @objc deinit
+}
+@_Concurrency::MainActor @preconcurrency public struct SpreedlyAfterpayPriceBreakdownView : SwiftUI::UIViewRepresentable {
+  @_Concurrency::MainActor @preconcurrency public init(amount: Swift::String, appearance: SpreedlyAfterpay::AfterpayPriceBreakdownAppearance = AfterpayPriceBreakdownAppearance())
+  @_Concurrency::MainActor @preconcurrency public func makeUIView(context: SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdownView.SwiftUI::Context) -> SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdown
+  @_Concurrency::MainActor @preconcurrency public func updateUIView(_ uiView: SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdown, context: SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdownView.SwiftUI::Context)
+  @_Concurrency::MainActor @preconcurrency public func sizeThatFits(_ proposal: SwiftUICore::ProposedViewSize, uiView: SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdown, context: SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdownView.SwiftUI::Context) -> CoreFoundation::CGSize?
+  public typealias Body = Swift::Never
+  public typealias Coordinator = Swift::Void
+  public typealias UIViewType = SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdown
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers final public class SpreedlyAfterpayWallet : ObjectiveC::NSObject, SpreedlyUI::WalletButtonProvider {
+  @objc final public let amount: Swift::String
+  @objc final public let customer: SpreedlyAfterpay::AfterpayCustomer
+  @objc final public let shippingHandler: (any SpreedlyAfterpay::AfterpayShippingHandler)?
+  @objc final public var checkoutOptions: SpreedlyAfterpay::AfterpayCheckoutOptions
+  @_spi(SpreedlySDKInternal) @nonobjc final public var onCheckoutFinished: ((SpreedlyCore::PaymentResult) -> Swift::Void)?
+  @_spi(SpreedlySDKInternal) @nonobjc final public var onCheckoutPending: (() -> Swift::Void)?
+  @_spi(SpreedlySDKInternal) @nonobjc final public var canStartCheckout: (() -> Swift::Bool)?
+  @objc convenience public init(amount: Swift::String, customer: SpreedlyAfterpay::AfterpayCustomer, shippingHandler: (any SpreedlyAfterpay::AfterpayShippingHandler)? = nil, appearance: SpreedlyAfterpay::AfterpayButtonAppearance = AfterpayButtonAppearance())
+  @objc(initWithAmount:customer:) convenience public init(amount: Swift::String, customer: SpreedlyAfterpay::AfterpayCustomer)
+  @objc final public var walletType: Swift::String {
+    @objc get
+  }
+  @objc final public var isWalletAvailable: Swift::Bool {
+    @objc get
+  }
+  @objc final public func makeButtonView() -> UIKit::UIView
+  @objc deinit
+}
+@_spi(SpreedlySDKInternal) extension SpreedlyAfterpay::SpreedlyAfterpayWallet : SpreedlyUI::WalletCheckoutReporting {
+}
+@objc @_hasMissingDesignatedInitializers @objcMembers @_Concurrency::MainActor @preconcurrency final public class SpreedlyAfterpayWalletButton : UIKit::UIView {
+  @objc @_Concurrency::MainActor @preconcurrency public static let buttonAccessibilityIdentifier: Swift::String
+  @objc @_Concurrency::MainActor @preconcurrency final public var amount: Swift::String {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var customer: SpreedlyAfterpay::AfterpayCustomer
+  @objc @_Concurrency::MainActor @preconcurrency final public var appearance: SpreedlyAfterpay::AfterpayButtonAppearance {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency final public var checkoutOptions: SpreedlyAfterpay::AfterpayCheckoutOptions {
+    @objc get
+    @objc set
+  }
+  @objc @_Concurrency::MainActor @preconcurrency convenience public init(amount: Swift::String, customer: SpreedlyAfterpay::AfterpayCustomer, shippingHandler: (any SpreedlyAfterpay::AfterpayShippingHandler)? = nil, appearance: SpreedlyAfterpay::AfterpayButtonAppearance = AfterpayButtonAppearance())
+  @objc(initWithAmount:customer:) @_Concurrency::MainActor @preconcurrency convenience public init(amount: Swift::String, customer: SpreedlyAfterpay::AfterpayCustomer)
+  @objc @_Concurrency::MainActor @preconcurrency final public var isAvailable: Swift::Bool {
+    @objc get
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override final public var intrinsicContentSize: CoreFoundation::CGSize {
+    @objc get
+  }
+  @_Concurrency::MainActor @preconcurrency @objc override final public func layoutSubviews()
+  @objc deinit
+}
+@_Concurrency::MainActor @preconcurrency public struct SpreedlyAfterpayWalletButtonView : SwiftUI::UIViewRepresentable {
+  @_Concurrency::MainActor @preconcurrency public init(amount: Swift::String, customer: SpreedlyAfterpay::AfterpayCustomer, shippingHandler: (any SpreedlyAfterpay::AfterpayShippingHandler)? = nil, appearance: SpreedlyAfterpay::AfterpayButtonAppearance = AfterpayButtonAppearance(), checkoutOptions: SpreedlyAfterpay::AfterpayCheckoutOptions = AfterpayCheckoutOptions())
+  @_Concurrency::MainActor @preconcurrency public func makeUIView(context: SpreedlyAfterpay::SpreedlyAfterpayWalletButtonView.SwiftUI::Context) -> SpreedlyAfterpay::SpreedlyAfterpayWalletButton
+  @_Concurrency::MainActor @preconcurrency public func updateUIView(_ uiView: SpreedlyAfterpay::SpreedlyAfterpayWalletButton, context: SpreedlyAfterpay::SpreedlyAfterpayWalletButtonView.SwiftUI::Context)
+  @_Concurrency::MainActor @preconcurrency public func sizeThatFits(_ proposal: SwiftUICore::ProposedViewSize, uiView: SpreedlyAfterpay::SpreedlyAfterpayWalletButton, context: SpreedlyAfterpay::SpreedlyAfterpayWalletButtonView.SwiftUI::Context) -> CoreFoundation::CGSize?
+  public typealias Body = Swift::Never
+  public typealias Coordinator = Swift::Void
+  public typealias UIViewType = SpreedlyAfterpay::SpreedlyAfterpayWalletButton
+}
+extension SpreedlyAfterpay::AfterpayButtonKind : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayButtonKind : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayButtonKind : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayColorPalette : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayColorPalette : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayColorPalette : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayBreakdownIntroText : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayBreakdownIntroText : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayBreakdownIntroText : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayLogoType : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayLogoType : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayLogoType : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayMoreInfoLinkStyle : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayMoreInfoLinkStyle : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayMoreInfoLinkStyle : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayMoreInfoModalTheme : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayMoreInfoModalTheme : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayMoreInfoModalTheme : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayLogoStyle : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayLogoStyle : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayLogoStyle : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayCancelReason : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayCancelReason : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayCancelReason : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayEnvironment : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayEnvironment : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayEnvironment : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayConfigurationError : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayConfigurationError : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayConfigurationError : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayFlowState : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayFlowState : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayFlowState : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayShippingOptionsError : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayShippingOptionsError : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayShippingOptionsError : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::AfterpayShippingOptionUpdateError : Swift::Equatable {}
+extension SpreedlyAfterpay::AfterpayShippingOptionUpdateError : Swift::Hashable {}
+extension SpreedlyAfterpay::AfterpayShippingOptionUpdateError : Swift::RawRepresentable {}
+extension SpreedlyAfterpay::SpreedlyAfterpayLogoView : Swift::Sendable {}
+extension SpreedlyAfterpay::SpreedlyAfterpayPriceBreakdownView : Swift::Sendable {}
+extension SpreedlyAfterpay::SpreedlyAfterpayWalletButtonView : Swift::Sendable {}

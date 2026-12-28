@@ -1,0 +1,10 @@
+{
+  "pkg_tag": "1.9.0-dev.20261228.1",
+  "pkg_branch": "sync/v1.9.0-dev.20261228.1",
+  "version": "1.9.0",
+  "sdk_sha": "e35d27603314b8675055d8b9513145ae5283f075",
+  "build_run_url": "https://github.com/spreedly/checkout-ios-sdk/actions/runs/52372249296",
+  "source_branch": "HC-1957-afterpay-integration",
+  "prepared_at": "2026-12-28T20:33:36Z",
+  "status": "prepared_awaiting_publish"
+}
